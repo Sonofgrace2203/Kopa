@@ -1,0 +1,45 @@
+@page "/PostContent"
+
+<div class="pdt-15 wvg-5" style="position: relative;">
+    <div>
+        <PostType />
+    </div>
+
+    <div class="pd pdl-0 pdb-22 bg-card corner-2 mgt-2 mahx-6 scroll-y">
+        <Comment />
+    </div>
+
+    <div class="pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+         style="position: absolute; bottom: 0; left: 0; right: 0;">
+        <div class="wf">
+            <ReplyInput />
+        </div>
+    </div>
+</div>
+
+
+<div class="wvl-5" style="padding-top: 9rem;">
+    <div>
+        <PostType />
+    </div>
+
+    <div class="pd pdl-0 pdb-22 bg-card corner-2 mgt-2 mahx-6 scroll-y">
+        <Comment />
+    </div>
+
+    <div class="pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+         style="position: fixed; bottom: 0; left: 0; right: 0;">
+        <div class="wf">
+            <ReplyInput />
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public EventCallback OnOpenCommentTab { get; set; }
+
+    public async Task OpenCommentTab()
+    {
+        await OnOpenCommentTab.InvokeAsync();
+    }
+}

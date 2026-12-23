@@ -1,0 +1,72 @@
+<div class="wvg-5">
+    <div class="bg-card corner-2 shadow-border-1 pd-1">
+        <div class="flex flex-spacebetween flex-center pdl pdr bdb pdb-1 mgb-1">
+            <div class="flex flex-center pd-4 pdl-0">
+                <i class="mdi mdi-post-outline mgr-2 fsz-15"></i>
+                <h6 class="fsz-14 fw-bold mg-0">Create Post</h6>
+            </div>
+            <i class="mdi mdi-pin fsz-13"></i>
+        </div>
+        <div class="flex pd pdb-2">
+            <img src="icons/dodorice.jpeg" alt="" class="round hx-05 wx-05 mgr-3">
+
+            <button class="pd pdl-5 corner-5 bg-gray bd-none wf text-left" @onclick="OpenCreatePost">
+                What's happening?
+            </button>
+        </div>
+
+        <div class="scroll-x wf flex mgl-4 mgt-2 mgb-2 pd-2 pdl-0">
+            <i class="mdi mdi-web fsz-12 mgr-1"></i>
+            <div class="flex flex-center mgt--1">
+                <h6 class="mg-0 fsz-11">Audience:</h6>
+                <select name="" id="" class="bg-primary-01 pd-1 corner-2 bd-none fsz-10 mgl-1">
+                    <option value="">Public</option>
+                    <option value="">Private</option>
+                    <option value="">Friends</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="wvl-5">
+    <div class="bg-card corner-2 shadow-border-1 pd-1">
+        <div class="flex flex-spacebetween flex-center pdl pdr bdb pdb-1 mgb-1">
+            <div class="flex flex-center pd-4 pdl-0">
+                <i class="mdi mdi-post-outline mgr-2"></i>
+                <h6 class="fsz-11 fw-bold mg-0">Create Post</h6>
+            </div>
+            <i class="mdi mdi-pin fsz-10"></i>
+        </div>
+        <div class="flex pd pdb-2">
+            <img src="icons/dodorice.jpeg" alt="" class="round hx-04 wx-04 mgr-3">
+
+            <button class="pd pdl-5 corner-5 bg-gray bd-none wf text-left fsz-13" @onclick="OpenCreatePost">
+                What's happening?
+            </button>
+        </div>
+
+        <div class="scroll-x flex mgl-4 mgt-2 mgb-2 pd-2 pdl-0">
+            <i class="mdi mdi-web fsz-12 mgr-1"></i>
+            <div class="flex flex-center mgt--1">
+                <h6 class="mg-0 fsz-11">Audience:</h6>
+                <select name="" id="" class="bg-primary-01 pd-1 corner-2 bd-none fsz-10 mgl-1">
+                    <option value="">Public</option>
+                    <option value="">Private</option>
+                    <option value="">Friends</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@code {
+    [Parameter] public EventCallback OnOpenCreatePost { get; set; }
+
+    private async Task OpenCreatePost()
+    {
+        await OnOpenCreatePost.InvokeAsync();
+    }
+}

@@ -1,0 +1,79 @@
+@using Microsoft.AspNetCore.Components
+
+<div class="wvg-5">
+    <div class="bg-black-04 shadow-border-1 wf" style="position: relative; top: 0; height: 100vh;">
+        <div class="wx-3 bg-card shadow-border-1 corner-2 pd" @onclick="OpenNotificationPost" style="position: absolute; right: 0; height: 95vh; border-bottom-left-radius: 1rem; border-top-left-radius: 1rem; cursor: pointer;">
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; top: 0; left: 0; right: 0; border-top-left-radius: 1rem;">
+                <h2 class="fsz-13 cl-primary fw-bold">Notifications</h2>
+                <i class="mdi mdi-close cl-primary text-right fsz-20 round pd-2 bg-primary-01"
+                   @onclick="CloseNotifications"></i>
+            </div>
+
+            <div class="scroll-y hf">
+                <div class="wf pdt-19 pdb-5 scroll-y" style="position: relative;">
+                    @for (int i = 1; i <= 10; i++)
+                    {
+                        <div class="flex shadow-border-3 pd">
+                            <img src="icons/dodorice.jpeg" alt="" class="hx-05 wx-05 round mgr-2">
+                            <div class="pd bg-primary-01 corner-2">
+                                <h5 class="fsz-11">Adeyemi Adewale and 24 others commented on your post.</h5>
+                                <i class="op-5 fsz-10">Join us in our weekend meal preparation... </i>
+                                <p class="fsz-9 text-right pd-1">29mins ago</p>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<div class="wvl-5">
+    <div class="bg-black-04 flex shadow-border-1 wf" style="position: absolute; top: 0; height: 100vh;">
+        <div class="wf bg-card shadow-border-1 corner-2 pd" style="position: relative; height: 100vh; cursor: pointer;" @onclick="OpenNotificationPost">
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; top: 0; left: 0; right: 0;">
+                <h2 class="fsz-13 cl-primary fw-bold">Notifications</h2>
+                <i class="mdi mdi-close cl-primary text-right fsz-20 round pd-2 bg-primary-01"
+                   @onclick="CloseNotifications"></i>
+            </div>
+
+            <div class="scroll-y hf">
+                <div class="wf pdt-19 pdb-5 scroll-y" style="position: relative;">
+                    @for (int i = 1; i <= 10; i++)
+                    {
+                        <div class="flex shadow-border-3 pd">
+                            <img src="icons/dodorice.jpeg" alt="" class="hx-05 wx-05 round mgr-2">
+                            <div class="pd bg-primary-01 corner-2">
+                                <h5 class="fsz-11">Adeyemi Adewale and 24 others commented on your post.</h5>
+                                <i class="op-5 fsz-10">Join us in our weekend meal preparation... </i>
+                                <p class="fsz-9 text-right pd-1">29mins ago</p>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+@code {
+    [Parameter] public EventCallback OnClose { get; set; }
+    [Parameter] public EventCallback OnOpenNotificationPost { get; set; }
+
+    private async Task CloseNotifications()
+    {
+        await OnClose.InvokeAsync();
+    }
+
+    private async Task OpenNotificationPost()
+    {
+        await OnOpenNotificationPost.InvokeAsync();
+    }
+}

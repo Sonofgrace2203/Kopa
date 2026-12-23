@@ -1,0 +1,134 @@
+@page "/Profile"
+@rendermode InteractiveServer
+@using Kopa.Components.HomeComponents
+@using Kopa.Components.ProfileComponents
+
+<PageTitle>Profile</PageTitle>
+
+<div class="pdt-5 pdb-26">
+    <div class="mgb-2 wvg-5">
+        <ProfileDetails />
+    </div>
+
+    <div class="mgb-2 wvl-5" style="padding-top: 4rem;">
+        <ProfileDetails />
+    </div>
+
+    <div class="mgb-2">
+        <ProfileInfo />
+    </div>
+
+    <div class="corner-2 bg-card scroll-x pd mgb-2 wvg-5">
+        <button class="bg-primary-01 cl-primary fsz-14 bg-transparent bd-none pd mgr-2"
+                @onclick="ShowProfilePosts">Posts</button>
+        <button class="bg-primary-01 cl-primary fsz-14 bg-transparent bd-none pd mgr-2"
+                @onclick="ShowProfilePhotos">Photos</button>
+        <button class="bg-primary-01 cl-primary fsz-14 bg-transparent bd-none pd mgr-2"
+                @onclick="ShowProfileClips">Clips</button>
+        <button class="bg-primary-01 cl-primary fsz-14 bg-transparent bd-none pd mgr-2"
+                @onclick="ShowProfilePinned">Pinned</button>
+        <button class="bg-primary-01 cl-primary fsz-14 bg-transparent bd-none pd mgr-2"
+                @onclick="ShowProfileBookmarked">Bookmarked</button>
+    </div>
+
+    <div class="corner-2 bg-card scroll-x pd mgb-2 wvl-5">
+        <button class="bg-primary-01 cl-primary fsz-12 bg-transparent bd-none pd mgr-1"
+                @onclick="ShowProfilePosts">Posts</button>
+        <button class="bg-primary-01 cl-primary fsz-12 bg-transparent bd-none pd mgr-1"
+                @onclick="ShowProfilePhotos">Photos</button>
+        <button class="bg-primary-01 cl-primary fsz-12 bg-transparent bd-none pd mgr-1"
+                @onclick="ShowProfileClips">Clips</button>
+        <button class="bg-primary-01 cl-primary fsz-12 bg-transparent bd-none pd mgr-1"
+                @onclick="ShowProfilePinned">Pinned</button>
+        <button class="bg-primary-01 cl-primary fsz-12 bg-transparent bd-none pd mgr-2"
+                @onclick="ShowProfileBookmarked">Bookmarked</button>
+    </div>
+
+    @if (showProfilePosts)
+    {
+        <div class="mgb-2">
+            <CreatePost />
+        </div>
+
+        <div class="mgb-2">
+            <PostType />
+        </div>
+    }
+
+    @if (showProfilePhotos)
+    {
+        <div class="mgb-2">
+            <ProfilePhotos />
+        </div>
+    }
+
+    @if (showProfileClips)
+    {
+        <div class="mgb-2">
+            <ProfileClips />
+        </div>
+    }
+
+    @if (showProfilePinned)
+    {
+        <div class="mgb-2">
+            <ProfileSettings />
+        </div>
+    }
+    @if (showProfileBookmarked)
+    {
+        <div class="mgb-2">
+            <ProfileSettings />
+        </div>
+    }
+</div>
+
+
+@code {
+    private bool showProfilePosts = true;
+    private bool showProfilePhotos = false;
+    private bool showProfileClips = false;
+    private bool showProfilePinned = false;
+    private bool showProfileBookmarked = false;
+
+    private void ShowProfilePosts()
+    {
+        showProfilePosts = true;
+        showProfilePhotos = false;
+        showProfileClips = false;
+        showProfilePinned = false;
+        showProfileBookmarked = false;
+    }
+    private void ShowProfilePhotos()
+    {
+        showProfilePosts = false;
+        showProfilePhotos = true;
+        showProfileClips = false;
+        showProfilePinned = false;
+        showProfileBookmarked = false;
+    }
+    private void ShowProfileClips()
+    {
+        showProfilePosts = false;
+        showProfilePhotos = false;
+        showProfileClips = true;
+        showProfilePinned = false;
+        showProfileBookmarked = false;
+    }
+    private void ShowProfilePinned()
+    {
+        showProfilePosts = false;
+        showProfilePhotos = false;
+        showProfileClips = false;
+        showProfilePinned = true;
+        showProfileBookmarked = false;
+    }
+    private void ShowProfileBookmarked()
+    {
+        showProfilePosts = false;
+        showProfilePhotos = false;
+        showProfileClips = false;
+        showProfilePinned = false;
+        showProfileBookmarked = true;
+    }
+}

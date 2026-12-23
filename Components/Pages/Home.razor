@@ -1,0 +1,198 @@
+﻿@page "/"
+@rendermode InteractiveServer
+@using Kopa.Components.HomeComponents
+
+<PageTitle>Home</PageTitle>
+
+<div class="pos-rel">
+    @* <div class="mgb-1 shadow border-5 pos-fix t-0 l-0 r-0 z-10">
+        <HomeTopBar OnOpenNotifications="OpenNotifications" OnOpenMessaging="OpenMessaging" />
+    </div> *@
+
+    <div class="hf pdb-27">
+        <div class="mgb-2 pdt-5 wvg-5">
+            <KopaHomePeople />
+        </div>
+
+        <div class="mgb-2 wvl-5" style="padding-top: 6.5rem;">
+            <KopaHomePeople />
+        </div>
+
+        <div class="mgb-2">
+            <CreatePost OnOpenCreatePost="OpenCreatePost" />
+        </div>
+
+        @for (int i = 1; i <= 3; i++)
+        {
+            <div class="mgb-2">
+                <PostType1 OnOpenCommentTab="OpenCommentTab" />
+            </div>
+        }
+
+        <div class="mgb-2">
+            <HomeGroupReel />
+        </div>
+
+        <div class="mgb-2">
+            <ConnectWithPeopleReel />
+        </div>
+
+        @for (int i = 1; i <= 3; i++)
+        {
+            <div class="mgb-2">
+                <PostType2 OnOpenCommentTab="OpenCommentTab" />
+            </div>
+        }
+
+        <div class="mgb-2">
+            <HomeReel />
+        </div>
+
+        @for (int i = 1; i <= 3; i++)
+        {
+            <div class="mgb-2">
+                <PostType OnOpenCommentTab="OpenCommentTab" />
+            </div>
+        }
+
+        <div class="mgb-2">
+            <HomeGroupReel />
+        </div>
+
+        <div class="mgb-2">
+            <ConnectWithPeopleReel />
+        </div>
+
+        @for (int i = 1; i <= 3; i++)
+        {
+            <div class="mgb-2">
+                <PostType2 OnOpenCommentTab="OpenCommentTab" />
+            </div>
+        }
+
+        <div class="mgb-2">
+            <HomeReel />
+        </div>
+
+        @for (int i = 1; i <= 3; i++)
+        {
+            <div class="mgb-2">
+                <PostType1 OnOpenCommentTab="OpenCommentTab" />
+            </div>
+        }
+    </div>
+
+    @if (createPostTab)
+    {
+        <div class="pos-fix t-0 l-0 r-0 z-15">
+            <CreatePostContent OnClose="CloseCreatePost" />
+        </div>
+    }
+
+    @if (notificationTab)
+    {
+        <div class="pos-fix t-0 l-0 r-0 z-15">
+            <Notifications OnClose="CloseNotifications" OnOpenNotificationPost="OpenOpenNotificationTab" />
+        </div>
+    }
+
+    @if (openNotificationTab)
+    {
+        <div class="pos-fix t-0 l-0 r-0 z-15">
+            <OpenNotification OnCancelOpenNotificationTab="CancelOpenNotificationTab" />
+        </div>
+    }
+
+    @if (messagingTab)
+    {
+        <div class="pos-fix t-0 l-0 r-0 z-15">
+            <Messaging OnClose="CloseMessaging" OnOpenMessageInbox="OpenMessageInbox" />
+        </div>
+    }
+
+    @if (messageInbox)
+    {
+        <div class="pos-fix t-0 l-0 r-0 z-15">
+            <MessageInbox OnCancelMessageTab="CloseMessageInbox" />
+        </div>
+    }
+
+    @if (commentTab)
+    {
+        <div class="pos-fix t-0 l-0 r-0 z-15">
+            @* <PostsComment OnCancelCommentTab="CancelCommentTab" OnCommentReply="CommentReply"
+                          CommentReply="@commentReply" /> *@
+
+            <PostsComment OnCancelCommentTab="CancelCommentTab" />
+        </div>
+    }
+</div>
+
+@code {
+    private bool commentTab = false;
+    private bool notificationTab = false;
+    private bool openNotificationTab = false;
+    private bool messagingTab = false;
+    private bool messageInbox = false;
+    private bool createPostTab = false;
+
+    private void CancelCommentTab()
+    {
+        commentTab = false;
+    }
+
+    private void OpenCommentTab()
+    {
+        commentTab = true;
+    }
+
+    private void OpenNotifications()
+    {
+        notificationTab = true;
+    }
+
+    private void CloseNotifications()
+    {
+        notificationTab = false;
+    }
+
+    private void OpenOpenNotificationTab()
+    {
+        openNotificationTab = true;
+    }
+
+    private void CancelOpenNotificationTab()
+    {
+        openNotificationTab = false;
+    }
+
+    private void OpenMessaging()
+    {
+        messagingTab = true;
+    }
+
+    private void CloseMessaging()
+    {
+        messagingTab = false;
+    }
+
+    private void OpenMessageInbox()
+    {
+        messageInbox = true;
+    }
+
+    private void CloseMessageInbox()
+    {
+        messageInbox = false;
+    }
+
+    private void OpenCreatePost()
+    {
+        createPostTab = true;
+    }
+
+    private void CloseCreatePost()
+    {
+        createPostTab = false;
+    }
+}

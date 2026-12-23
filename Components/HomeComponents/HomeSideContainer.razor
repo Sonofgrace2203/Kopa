@@ -1,0 +1,35 @@
+@using Kopa.Components.Shared.HomeSideContainer
+
+<div class="wx-35 scroll-y mgl--10" style="height: 88vh;">
+    <div class="pd pdr-0 pdl-0">
+        <div class="wf">
+            <h4 class="fsz-15 pd pdl-0">Connect with Others</h4>
+            <div class="scroll-x flex wf">
+                @for (int i = 1; i <= 6; i++)
+                {
+                    <div class="wf bg-card bd shadow-border-1 corner-2 mgr-5">
+                        <HomeConnectCard />
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="pd pdl-0 pdr-0 mgt--6">
+        <div class="wf">
+            <h4 class="fsz-15 pd pdl-0">Top Communities</h4>
+            <div class="wf scroll-x flex">
+                @for (int i = 1; i <= 6; i++)
+                {
+                    <div class="bg-card bd shadow-border-1 corner-2 mgr-5">
+                        <HomeGroupCard />
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="mgt-3">
+        <HomeNotification />
+    </div>
+</div>

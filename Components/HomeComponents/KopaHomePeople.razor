@@ -1,0 +1,68 @@
+@inject NavigationManager Nav
+
+<div class="wvg-5">
+    <div class="bg-card corner-2 shadow-border-1 pd-1">
+        <div class="flex flex-spacebetween flex-center pd bdb pdb-2">
+            <div class="pd-2 pdl-0">
+                <h3 class="fsz-16 mg-0 pdb-1">People on CorperConnect</h3>
+                <p class="mg-0 pd-0 fsz-12">Discover people in the community</p>
+            </div>
+
+            <div class="flex flex-center cl-primary">
+                <button class="bg-transparent bd-none flex flex-center">
+                    <button class="fsz-12 bg-transparent bd-none">See all</button>
+                    <i class="mdi mdi-arrow-right fsz-15"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="scroll-x wf">
+            <div class="pdt-3">
+                <div class="flex pd-2">
+                    @for (int i = 1; i < 20; i++)
+                    {
+                        <div class="pd-2 bd shadow-border-5" @onclick='() => Nav.NavigateTo("Profile")'>
+                            <img src="icons/dodorice.jpeg" alt="" class="round wx-12 hx-12 pd-2">
+                            <span class="wx-15">
+                                <p class="mg-0 pdt-2 fsz-15 text-center">Amara Joy</p>
+                            </span>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="wvl-5">
+    <div class="bg-card corner-2 shadow-border-1 pd-1">
+        <div class="flex flex-spacebetween flex-center pd bdb pdb-2">
+            <div class="">
+                <h3 class="fsz-12 mg-0 pdb-1">People on CorperConnect</h3>
+                <p class="mg-0 pd-0 fsz-9">Discover people in the community</p>
+            </div>
+            <div class="flex flex-center cl-primary">
+                <button class="bg-transparent bd-none flex flex-center">
+                    <button class="fsz-10 bg-transparent bd-none">See all</button>
+                    <i class="mdi mdi-arrow-right fsz-12"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="scroll-x wf">
+            <div class="pdt-3">
+                <div class="flex pd-2">
+                    @for (int i = 1; i < 20; i++)
+                    {
+                        <div class="pd-2 bd shadow-border-5"  @onclick='() => Nav.NavigateTo("Profile")'>
+                            <img src="icons/dodorice.jpeg" alt="" class="round wx-07 hx-07">
+                            <span class="wx-15">
+                                <p class="mg-0 pdt-2 fsz-10 text-center">Amara Joy</p>
+                            </span>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,278 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.VerifyReferenceTrimCompatibility = 
+build_property.VerifyReferenceAotCompatibility = 
+build_property.TargetFramework = net11.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v11.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EntryPointFilePath = 
+build_property._SupportedPlatformList = browser
+build_property.RootNamespace = Kopa
+build_property.RootNamespace = Kopa
+build_property.ProjectDir = /Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = false
+build_property.RazorLangVersion = 11.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 11.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/App.razor]
+build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9BcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/CommunityComponent/CommunityGroup.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Db21tdW5pdHlDb21wb25lbnQvQ29tbXVuaXR5R3JvdXAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/GroupProfileComponent/GroupMembersPost.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Hcm91cFByb2ZpbGVDb21wb25lbnQvR3JvdXBNZW1iZXJzUG9zdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/GroupProfileComponent/GroupProfileClips.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Hcm91cFByb2ZpbGVDb21wb25lbnQvR3JvdXBQcm9maWxlQ2xpcHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/GroupProfileComponent/GroupProfileDetails.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Hcm91cFByb2ZpbGVDb21wb25lbnQvR3JvdXBQcm9maWxlRGV0YWlscy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/GroupProfileComponent/GroupProfileInfo.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Hcm91cFByb2ZpbGVDb21wb25lbnQvR3JvdXBQcm9maWxlSW5mby5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/GroupProfileComponent/GroupProfilePhotos.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Hcm91cFByb2ZpbGVDb21wb25lbnQvR3JvdXBQcm9maWxlUGhvdG9zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/ConnectWithPeopleReel.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Db25uZWN0V2l0aFBlb3BsZVJlZWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/CreatePost.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9DcmVhdGVQb3N0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/CreatePostContent.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9DcmVhdGVQb3N0Q29udGVudC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/GroupMessaging.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Hcm91cE1lc3NhZ2luZy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/HomeGroupReel.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Ib21lR3JvdXBSZWVsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/HomeReel.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Ib21lUmVlbC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/HomeSideContainer.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Ib21lU2lkZUNvbnRhaW5lci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/HomeTopBar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Ib21lVG9wQmFyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/KopaHomePeople.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Lb3BhSG9tZVBlb3BsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/Notifications.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Ob3RpZmljYXRpb25zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/OpenNotification.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9PcGVuTm90aWZpY2F0aW9uLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/PostContent.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Qb3N0Q29udGVudC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/PostsComment.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Qb3N0c0NvbW1lbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/PostType.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Qb3N0VHlwZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/PostType1.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Qb3N0VHlwZTEucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/HomeComponents/PostType2.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Ib21lQ29tcG9uZW50cy9Qb3N0VHlwZTIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/MessageComponent/CreateNewGroupMessage.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9NZXNzYWdlQ29tcG9uZW50L0NyZWF0ZU5ld0dyb3VwTWVzc2FnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/MessageComponent/MessageInbox.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9NZXNzYWdlQ29tcG9uZW50L01lc3NhZ2VJbmJveC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/MessageComponent/MessagesChats.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9NZXNzYWdlQ29tcG9uZW50L01lc3NhZ2VzQ2hhdHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/MessageComponent/Messaging.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9NZXNzYWdlQ29tcG9uZW50L01lc3NhZ2luZy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/MessageComponent/StartNewMessage.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9NZXNzYWdlQ29tcG9uZW50L1N0YXJ0TmV3TWVzc2FnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Pages/Communities.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Db21tdW5pdGllcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Pages/Error.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FcnJvci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Pages/GroupProfile.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Hcm91cFByb2ZpbGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Ib21lLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Pages/NotFound.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Ob3RGb3VuZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Pages/Profile.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Qcm9maWxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/ProfileComponents/ProfileClips.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Qcm9maWxlQ29tcG9uZW50cy9Qcm9maWxlQ2xpcHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/ProfileComponents/ProfileDetails.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Qcm9maWxlQ29tcG9uZW50cy9Qcm9maWxlRGV0YWlscy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/ProfileComponents/ProfileInfo.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Qcm9maWxlQ29tcG9uZW50cy9Qcm9maWxlSW5mby5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/ProfileComponents/ProfilePhotos.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Qcm9maWxlQ29tcG9uZW50cy9Qcm9maWxlUGhvdG9zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/ProfileComponents/ProfileSettings.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Qcm9maWxlQ29tcG9uZW50cy9Qcm9maWxlU2V0dGluZ3MucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Sb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/Comment.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvQ29tbWVudC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/CommunityCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvQ29tbXVuaXR5Q2FyZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/HomeConnectCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvSG9tZUNvbm5lY3RDYXJkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/HomeGroupCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvSG9tZUdyb3VwQ2FyZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/HomePictureReelCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvSG9tZVBpY3R1cmVSZWVsQ2FyZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/HomeSideContainer/HomeConnectPeople.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvSG9tZVNpZGVDb250YWluZXIvSG9tZUNvbm5lY3RQZW9wbGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/HomeSideContainer/HomeNotification.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvSG9tZVNpZGVDb250YWluZXIvSG9tZU5vdGlmaWNhdGlvbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/Message.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvTWVzc2FnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/PostMenuCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvUG9zdE1lbnVDYXJkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/PostProfileCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvUG9zdFByb2ZpbGVDYXJkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/ProfileCard/EducationCareerInfo.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvUHJvZmlsZUNhcmQvRWR1Y2F0aW9uQ2FyZWVySW5mby5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/ProfileCard/NYSCInfo.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvUHJvZmlsZUNhcmQvTllTQ0luZm8ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/ProfileCard/PersonalInfo.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvUHJvZmlsZUNhcmQvUGVyc29uYWxJbmZvLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/ProfileCard/ProfessionalInfo.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvUHJvZmlsZUNhcmQvUHJvZmVzc2lvbmFsSW5mby5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/ReplyInput.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvUmVwbHlJbnB1dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Shared/SearchPeople.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9TaGFyZWQvU2VhcmNoUGVvcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9fSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9MYXlvdXQvTWFpbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-s2s7zj7y1c
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9MYXlvdXQvTmF2TWVudS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-rfhvp8ycd6
+
+[/Users/sonofgrace/Desktop/local-host/blazor-wasm/Kopa/Components/Layout/ReconnectModal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9MYXlvdXQvUmVjb25uZWN0TW9kYWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-pslorvyuod

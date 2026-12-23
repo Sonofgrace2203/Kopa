@@ -1,0 +1,99 @@
+@using Kopa.Components.Pages
+@using Kopa.Components.Shared
+
+@* Desktop / Larger View (wvg-5) *@
+<div class="wvg-5">
+    <div class="bg-black-04 flex shadow-border-1 flex-center align-center wf"
+         style="position: fixed; inset: 0; height: 100vh;">
+        <div class="wx-7 hx-55 bg-card shadow-border-1 corner-2 pd pdl-0" style="position: relative;">
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; top: 0; left: 0; right: 0;">
+                <h2 class="fsz-13 cl-primary fw-bold">Comments</h2>
+                <i class="mdi mdi-close cl-primary text-right fsz-20 round pd-2 bg-primary-01"
+                   @onclick="CancelCommentTab"></i>
+            </div>
+
+            <div class="scroll-y hf">
+                <div class="wf pdt-1 scroll-y" style="position: relative;">
+                    <div class="scroll-y hf">
+                        <div class="wf pdb-1 scroll-y" style="position: relative;">
+                            <div class="wf pdt-14 pdb-20 scroll-y" style="position: relative;">
+                                @for (int i = 1; i <= 5; i++)
+                                {
+                                    <Comment @key="i" Level="0" MaxDepth="2" OnPostComment="HandlePostComment" />
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; bottom: 0; left: 0; right: 0;">
+                <div class="wf">
+                    <ReplyInput OnReply="PostComment" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Mobile / Smaller View (wvl-5) *@
+<div class="wvl-5" style="height: 100vh;">
+    <div class="bg-black-04 flex shadow-border-1 flex-center align-center wf"
+         style="position: fixed; inset: 0; height: 100vh;">
+        <div class="wf pd bg-card shadow-border-1 corner-2 pd pdl-0 mgt-15"
+             style="position: relative; height: 100vh; border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; top: 0; left: 0; right: 0; border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+                <h2 class="fsz-13 cl-primary fw-bold">Comments</h2>
+                <i class="mdi mdi-close cl-primary text-right fsz-20 round pd-2 bg-primary-01"
+                   @onclick="CancelCommentTab"></i>
+            </div>
+
+            <div class="scroll-y hf">
+                <div class="wf pdt-1 scroll-y" style="position: relative;">
+                    <div class="scroll-y hf">
+                        <div class="wf pdb-5 scroll-y" style="position: relative;">
+                            <div class="wf pdt-15 pdb-20 scroll-y" style="position: relative;">
+                                @for (int i = 1; i <= 7; i++)
+                                {
+                                    <Comment @key="i" Level="0" MaxDepth="2" OnPostComment="HandlePostComment" />
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mgb-2 pd-5 flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; bottom: 0; left: 0; right: 0;">
+                <div class="wf">
+                    <ReplyInput OnReply="PostComment" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public EventCallback OnCancelCommentTab { get; set; }
+    [Parameter] public EventCallback OnPostComment { get; set; }
+
+    public async Task CancelCommentTab()
+    {
+        await OnCancelCommentTab.InvokeAsync();
+    }
+
+    private async Task HandlePostComment(string reply)
+    {
+        Console.WriteLine($"Reply submitted: {reply}");
+
+        await OnPostComment.InvokeAsync(reply);
+    }
+
+    private async Task PostComment()
+    {
+        await OnPostComment.InvokeAsync();
+    }
+}

@@ -1,0 +1,74 @@
+@page "/Community"
+@rendermode InteractiveServer
+
+<PageTitle>Community</PageTitle>
+
+<div class="wvg-5">
+    <div class="scroll-y" style="height: 100vh;">
+        <div class="bg-card pd-2 mgt-5 shadow-border-5 corner-2">
+            <div class="">
+                <h4 class="pdt pdb-2 mgb-2 bdb cl-primary">My Communities</h4>
+    
+                <div class="hx-38 scroll-y">
+                    @for (int i = 1; i <= 4; i++)
+                    {
+                        <div class="mgb-2">
+                            <CommunityCard />
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-card pd-2 mgt-3 shadow-border-5 corner-2">
+            <div class="mgt-4">
+                <h4 class="pdt pdb-2 mgb-2 bdb cl-primary">Top Communities</h4>
+    
+                <div class="hx-38 scroll-y">
+                    @for (int i = 1; i <= 4; i++)
+                    {
+                        <div class="mgb-2">
+                            <CommunityCard />
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="wvl-5">
+    <div class="scroll-y mgt-22 mgb-28" style="height: 100vh;">
+        <div class="bg-card pd-2 mgt-12 shadow-border-5 corner-2">
+            <div class="">
+                <h4 class="pdt pdb-2 mgb-2 bdb cl-primary">My Communities</h4>
+    
+                <div class="hx-38 scroll-y">
+                    @for (int i = 1; i <= 4; i++)
+                    {
+                        <div class="mgb-2">
+                            <CommunityCard />
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-card pd-2 mgt-3 shadow-border-5 corner-2">
+            <div class="mgt-4">
+                <h4 class="pdt pdb-2 mgb-2 bdb cl-primary">Top Communities</h4>
+    
+                <div class="hx-38 scroll-y">
+                    @for (int i = 1; i <= 4; i++)
+                    {
+                        <div class="mgb-2">
+                            <CommunityCard />
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

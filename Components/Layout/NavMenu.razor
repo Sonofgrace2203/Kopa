@@ -1,0 +1,311 @@
+﻿@inject NavigationManager Nav
+
+<div class="wvg-5" style="position: relative; z-index: 20px;">
+    <nav-menu class="">
+        @* <input type="checkbox" title="Navigation menu" class="navbar-toggler" /> *@
+        <div class="nav-scrollable">
+            <nav class="mgl-3 mgb-5">
+                @* <div class="flex stack corner-2 shadow-border-5 bd corner-2 bg-primary-01 mgb-2 pd-5" style="margin-top: 4rem;">
+                <img src="icons/dodorice.jpeg" alt="" class="wx-12 hx-12 round mg-a pd">
+
+                <div class="pd">
+                    <h3 class="text-center">Blessing Okafor</h3>
+                    <p class="fsz-13 text-center op-5">Intentional supreme God is behind me.</p>
+                </div>
+            </div> *@
+
+                <div class="flex flex-center corner-2 mgb-5" style="margin-top: 4rem;">
+                    <img src="icons/dodorice.jpeg" alt="" class="wx-05 hx-05 round mg-a pd">
+
+                    <div class="">
+                        <h3 class="text-left fsz-16 cl-primary">Blessing Okafor</h3>
+                        <p class="fsz-12 text-left pdt-2 op-5">Intentional supreme God is behind me.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="mgb-2 flex flex-start" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("")'>
+                        <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;" href=""
+                                 Match="NavLinkMatch.All">
+                            <img src="icons/NavMenuIcons/Home.png" alt="" class="wx-05 hx-05 mgr-3">
+                            <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Home</span>
+                        </NavLink>
+                    </div>
+
+                    <div class="mgb-2 flex flex-start" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("")'>
+                        <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;" href=""
+                                 Match="NavLinkMatch.All">
+                            <img src="icons/NavMenuIcons/Market.png" alt="" class="wx-05 hx-05 mgr-3">
+                            <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Market</span>
+                        </NavLink>
+                    </div>
+
+                    <div class="mgb-2 flex flex-start" style="cursor: pointer;"
+                         @onclick='() => Nav.NavigateTo("Community")'>
+                        <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
+                                 href="Community" Match="NavLinkMatch.All">
+                            <img src="icons/NavMenuIcons/community.png" alt="" class="wx-05 hx-05 mgr-3">
+                            <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Community</span>
+                        </NavLink>
+                    </div>
+
+                    <div class="mgb-2 flex flex-start" style="cursor: pointer;"
+                         @onclick='() => Nav.NavigateTo("Profile")'>
+                        <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;" href=""
+                                 Match="NavLinkMatch.All">
+                            <img src="icons/NavMenuIcons/profilecorper.png" alt="" class="wx-05 hx-05 mgr-3">
+                            <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Profile</span>
+                        </NavLink>
+                    </div>
+
+                    <div class="mgb-2 flex flex-start" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("")'>
+                        <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;" href=""
+                                 Match="NavLinkMatch.All">
+                            <img src="icons/NavMenuIcons/Setting.png" alt="" class="wx-05 hx-05 mgr-3">
+                            <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Settings</span>
+                        </NavLink>
+                    </div>
+                </div>
+
+                <div class="pd pdl-0 corner-2">
+                    <h4 class="pd pdl-0 fsz-12 bdb">My Communities</h4>
+
+                    <div class="hx-15 scroll">
+                        @for (int i = 1; i <= 5; i++)
+                        {
+                            <div class="pd-2 bg-card corner-2 flex flex-start mgb-2"
+                                 @onclick='() => Nav.NavigateTo("CommunityGroup")' style="cursor: pointer;">
+                                <div class="flex flex-center">
+                                    <img src="icons/dodorice.jpeg" alt="" class="round hx-03 wx-03 mgr-3">
+                                    <p class="fsz-12">NYSC Benue Platoon 5</p>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <div class="bg-card text-center pd mgb-2 corner-2 shadow-border-5">
+                    <NavLink class="nav-link cl-fatal fw-bold" style="text-decoration: none;" href="weather">
+                        <i class="mdi mdi-logout fsz-15"></i>
+                        <span class="" aria-hidden="true">Logout</span>
+                    </NavLink>
+                </div>
+            </nav>
+        </div>
+    </nav-menu>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="wvl-5">
+    <nav-menu class="pdt-30">
+        @* <input type="checkbox" title="Navigation menu" class="navbar-toggler" /> *@
+        <div class="bg-card">
+            <nav class="mgl-3 flex flex-spacearound">
+                <div class="mgb-2 flex flex-start pd-2" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("")'>
+                    <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href=""
+                             Match="NavLinkMatch.All">
+                        <img src="icons/NavMenuIcons/Home.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2">
+                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Home</span>
+                    </NavLink>
+                </div>
+
+                <div class="mgb-2 flex flex-start pd-2" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("")'>
+                    <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href=""
+                             Match="NavLinkMatch.All">
+                        <img src="icons/NavMenuIcons/Market.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2">
+                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Market</span>
+                    </NavLink>
+                </div>
+
+                <div class="mgb-2 flex flex-start pd-2" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("Community")'>
+                    <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href="Community"
+                             Match="NavLinkMatch.All">
+                        <img src="icons/NavMenuIcons/community.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2">
+                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Community</span>
+                    </NavLink>
+                </div>
+
+                <div class="mgb-2 flex flex-start pd-2" style="cursor: pointer;"
+                     @onclick='() => Nav.NavigateTo("Profile")'>
+                    <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href="Profile"
+                             Match="NavLinkMatch.All">
+                        <img src="icons/NavMenuIcons/profilecorper.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2">
+                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Profile</span>
+                    </NavLink>
+                </div>
+
+                @* <div class="mgb-2 flex flex-start pd-2" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("")'>
+                    <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href=""
+                             Match="NavLinkMatch.All">
+                        <img src="icons/NavMenuIcons/Setting.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2">
+                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Settings</span>
+                    </NavLink>
+                </div> *@
+
+                <div class="mgb-2 flex flex-start pd-2" style="cursor: pointer;" @onclick="OpenMoreMenu">
+                    <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href=""
+                             Match="NavLinkMatch.All">
+                        @* <img src="icons/NavMenuIcons/Setting.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2"> *@
+                        <i class="mdi mdi-menu fsz-35 pdt-2 mgb-2"></i>
+                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Menu</span>
+                    </NavLink>
+                </div>
+
+                @* <div class="bg-card text-center pd mgb-2 corner-2 shadow-border-5">
+                    <NavLink class="nav-link cl-fatal fw-bold" style="text-decoration: none;" href="weather">
+                        <i class="mdi mdi-logout fsz-15"></i>
+                        <span class="" aria-hidden="true">Logout</span>
+                    </NavLink>
+                </div> *@
+            </nav>
+        </div>
+
+        @if (showMoreMenu)
+        {
+            <div class="bg-card"
+                 style="position: fixed; top: 0; bottom: 0; left: 0; right: 0; z-index: 30px; height: 100vh;">
+                <div class="pd-2 bg-card pos-rel">
+                    <div class="flex flex-spacebetween flex-center pd shadow-border-5 bg-card pos-abs t-0 l-0 r-0">
+                        <h4 class="fsz-15">More Menu</h4>
+                        <button class="mdi mdi-close fsz-25 pd-2 round bd-none bg-transparent"
+                                @onclick="CloseMoreMenu"></button>
+                    </div>
+
+                    <div class="pdt-25 scroll" style="height: 100vh;">
+                        <div class="flex flex-start">
+                            <div class="flex flex-center corner-2 mgb-2" style="margin-top: 0.2rem;">
+                                <img src="icons/dodorice.jpeg" alt="" class="wx-05 hx-05 round pd">
+
+                                <div class="">
+                                    <h3 class="text-left fsz-16 cl-primary">Blessing Okafor</h3>
+                                    <p class="fsz-12 text-left pdt-2 op-5">Intentional supreme God is behind me.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hf scroll">
+                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                                 @onclick='() => Nav.NavigateTo("")'>
+                                <div class="flex flex-spacebetween flex-center wf">
+                                    <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
+                                             href="" Match="NavLinkMatch.All">
+                                        <img src="icons/NavMenuIcons/Home.png" alt="" class="wx-05 hx-05 mgr-3">
+                                        <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Home</span>
+                                    </NavLink>
+                                    <i class="mdi mdi-chevron-right fsz-35 op-3"></i>
+                                </div>
+                            </div>
+
+                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                                 @onclick='() => Nav.NavigateTo("")'>
+                                <div class="flex flex-spacebetween flex-center wf">
+                                    <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
+                                             href="" Match="NavLinkMatch.All">
+                                        <img src="icons/NavMenuIcons/Market.png" alt="" class="wx-05 hx-05 mgr-3">
+                                        <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Market</span>
+                                    </NavLink>
+                                    <i class="mdi mdi-chevron-right fsz-35 op-3"></i>
+                                </div>
+                            </div>
+
+                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                                 @onclick='() => Nav.NavigateTo("Community")'>
+                                <div class="flex flex-spacebetween flex-center wf">
+                                    <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
+                                             href="Community" Match="NavLinkMatch.All">
+                                        <img src="icons/NavMenuIcons/community.png" alt="" class="wx-05 hx-05 mgr-3">
+                                        <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Community</span>
+                                    </NavLink>
+                                    <i class="mdi mdi-chevron-right fsz-35 op-3"></i>
+                                </div>
+                            </div>
+
+                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                                 @onclick='() => Nav.NavigateTo("Profile")'>
+                                <div class="flex flex-spacebetween flex-center wf">
+                                    <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
+                                             href="" Match="NavLinkMatch.All">
+                                        <img src="icons/NavMenuIcons/profilecorper.png" alt="" class="wx-05 hx-05 mgr-3">
+                                        <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Profile</span>
+                                    </NavLink>
+                                    <i class="mdi mdi-chevron-right fsz-35 op-3"></i>
+                                </div>
+                            </div>
+
+                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                                 @onclick='() => Nav.NavigateTo("")'>
+                                <div class="flex flex-spacebetween flex-center wf">
+                                    <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
+                                             href="" Match="NavLinkMatch.All">
+                                        <img src="icons/NavMenuIcons/Setting.png" alt="" class="wx-05 hx-05 mgr-3">
+                                        <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Settings</span>
+                                    </NavLink>
+                                    <i class="mdi mdi-chevron-right fsz-35 op-3"></i>
+                                </div>
+                            </div>
+                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                                 @onclick='() => Nav.NavigateTo("")'>
+                                <div class="flex flex-spacebetween flex-center wf">
+                                    <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
+                                             href="" Match="NavLinkMatch.All">
+                                        <img src="icons/NavMenuIcons/Market.png" alt="" class="wx-05 hx-05 mgr-3">
+                                        <span class="fsz-15 cl-primary fw-bold" aria-hidden="true">Market</span>
+                                    </NavLink>
+                                    <i class="mdi mdi-chevron-right fsz-35 op-3"></i>
+                                </div>
+                            </div>
+
+                            <div class="pd pdl-0 corner-2">
+                                <h4 class="pd pdl-0 fsz-12 bdb">My Communities</h4>
+
+                                <div class="hx-15 scroll">
+                                    @for (int i = 1; i <= 5; i++)
+                                    {
+                                        <div class="pd-2 bg-card corner-2 flex flex-start mgb-2"
+                                             @onclick='() => Nav.NavigateTo("CommunityGroup")' style="cursor: pointer;">
+                                            <div class="flex flex-center">
+                                                <img src="icons/dodorice.jpeg" alt="" class="round hx-03 wx-03 mgr-3">
+                                                <p class="fsz-12">NYSC Benue Platoon 5</p>
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+
+                            <div class="bg-fatal-01 text-center pd mgb-2 corner-2">
+                                <NavLink class="nav-link cl-fatal fw-bold" style="text-decoration: none;" href="weather">
+                                    <i class="mdi mdi-logout fsz-15"></i>
+                                    <span class="" aria-hidden="true">Logout</span>
+                                </NavLink>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </nav-menu>
+</div>
+
+@code {
+    private bool showMoreMenu = false;
+
+    private void OpenMoreMenu()
+    {
+        showMoreMenu = true;
+    }
+
+    private void CloseMoreMenu()
+    {
+        showMoreMenu = false;
+    }
+}

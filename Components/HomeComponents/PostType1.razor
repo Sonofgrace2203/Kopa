@@ -1,0 +1,107 @@
+<div class="bg-card corner-2 shadow-border-1 wvg-5">
+    <div class="pd-2">
+        <div class="flex flex-spacebetween flex-center pdb-3">
+            <div class="flex pd-2 flex-center">
+                <img src="icons/dodorice.jpeg" alt="" class="round hx-03 wx-03 mgr-3">
+
+                <div class="">
+                    <h4 class="mg-0 fsz-12">Blessing Okafor</h4>
+                    <div class="flex">
+                        <p class="mg-0 fsz-10 pd-0 flex flex-center">Propective corp</p>
+                        <i class="mdi mdi-star fsz-4 mgt-2 pdl-1 pdr-1"></i>
+                        <p class="mg-0 fsz-10 pd-0">2h ago</p>
+                        <i class="mdi mdi-star fsz-4 mgt-2 pdl-1 pdr-1"></i>
+                        <p class="mg-0 fsz-10 pd-0">Lagos</p>
+                    </div>
+                </div>
+            </div>
+            <i class="mdi mdi-dots-vertical"></i>
+        </div>
+    </div>
+
+    <div class="mgt--3">
+        <p class="mg-0 pd fsz-13">Favourite weekend dish from #Blessing_Okafor</p>
+        <i class="fsz-12 op-6 pd mgt--6 block">see more...</i>
+    </div>
+
+    <div class="mgb-2 hx-5">
+        <img src="icons/dodorice.jpeg" alt="" class="wp-100 hf">
+    </div>
+
+    <div class="flex flex-spacearound">
+        <button class="flex mg-0 flex-center wf pd-2 bg-gray-02 bd-none">
+            <i class="mdi mdi-thumb-up-outline fsz-18 pdr-2"></i>
+            <p class="mg-0 fsz-13">243</p>
+        </button>
+
+        <button class="flex flex-center wf pd-2 bg-gray-02 bd-none" @onclick="OpenCommentTab">
+            <i class="mdi mdi-comment-outline fsz-18 pdr-2"></i>
+            <p class="mg-0 fsz-13">243</p>
+        </button>
+
+        <button class="flex flex-center wf pd-2 bg-gray-02 bd-none">
+            <i class="mdi mdi-share-outline fsz-18 pdr-2"></i>
+            <p class="mg-0 fsz-13">243</p>
+        </button>
+    </div>
+</div>
+
+
+
+
+<div class="bg-card corner-2 shadow-border-1 wvl-5">
+    <div class="pd-2">
+        <div class="flex flex-spacebetween flex-center pdb-3">
+            <div class="flex flex-center pd-2">
+                <img src="icons/dodorice.jpeg" alt="" class="round hx-03 wx-03 mgr-3">
+
+                <div>
+                    <h4 class="mg-0 fsz-12">Blessing Okafor</h4>
+                    <div class="flex">
+                        <p class="mg-0 fsz-10 pd-0 flex flex-center">Propective corp</p>
+                        <i class="mdi mdi-star fsz-4 mgt-2 pdl-1 pdr-1"></i>
+                        <p class="mg-0 fsz-10 pd-0">2h ago</p>
+                        <i class="mdi mdi-star fsz-4 mgt-2 pdl-1 pdr-1"></i>
+                        <p class="mg-0 fsz-10 pd-0">Lagos</p>
+                    </div>
+                </div>
+            </div>
+            <i class="mdi mdi-dots-vertical"></i>
+        </div>
+    </div>
+
+    <div class="mgt--3">
+        <p class="mg-0 pd fsz-11">Favourite weekend dish from #Blessing_Okafor</p>
+        <i class="fsz-10 op-6 pd mgt--7 block">see more...</i>
+    </div>
+
+    <div class="mgb-2 hx-5">
+        <img src="icons/dodorice.jpeg" alt="" class="wp-100 hf">
+    </div>
+
+    <div class="flex flex-spacearound">
+        <button class="flex mg-0 flex-center wf pd-2 bg-gray-02 bd-none">
+            <i class="mdi mdi-thumb-up-outline fsz-15 pdr-2"></i>
+            <p class="mg-0 fsz-13">243</p>
+        </button>
+
+        <button class="flex flex-center wf pd-2 bg-gray-02 bd-none" @onclick="OpenCommentTab">
+            <i class="mdi mdi-comment-outline fsz-15 pdr-2"></i>
+            <p class="mg-0 fsz-13">243</p>
+        </button>
+
+        <button class="flex flex-center wf pd-2 bg-gray-02 bd-none">
+            <i class="mdi mdi-share-outline fsz-15 pdr-2"></i>
+            <p class="mg-0 fsz-13">243</p>
+        </button>
+    </div>
+</div>
+
+@code {
+    [Parameter] public EventCallback OnOpenCommentTab { get; set; }
+
+    public async Task OpenCommentTab()
+    {
+        await OnOpenCommentTab.InvokeAsync();
+    }
+}

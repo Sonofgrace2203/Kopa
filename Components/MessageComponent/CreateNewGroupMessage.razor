@@ -1,0 +1,64 @@
+<div class="pdt-20 hf">
+    <div class="pd bg-card hf">
+        <div>
+            <div class="flex pdb">
+                <div class="mg-a">
+                    <img src="icons/dodorice.jpeg" alt="" class="wx-06 hx-06 round">
+                </div>
+            </div>
+
+            <div class="stack pdb">
+                <label class="fsz-10 fw-bold pdb-2">Group Name</label>
+                <input type="text" class="bdb pd-2 bg-trabsparent bg-gray fsz-12 bd-none">
+            </div>
+
+            <div class="stack pdb">
+                <label class="fsz-10 fw-bold pdb-2">Group Description</label>
+                <input type="text" class="bdb pd-2 bg-trabsparent bg-gray fsz-12 bd-none">
+            </div>
+
+            <div class="stack pdb">
+                <span class="flex flex-center flex-spacebetween">
+                    <label class="fsz-10 fw-bold pdb-2">Add Members</label>
+                    <i class="fsz-9 cl-primary">203 Contacts (20 Selected)</i>
+                </span>
+                <div class="mahx-3 scroll-y">
+                    @for (int i = 1; i <= 20; i++)
+                    {
+                        <div class="flex flex-spacebetween flex-center pd-2" @onclick="OpenMessageInbox">
+                            <div class="flex flex-center">
+                                <img src="icons/dodorice.jpeg" alt="" class="wx-02 hx-02 round mgr-2">
+                                <h3 class="fsz-9">Adetunji Ademola</h3>
+                            </div>
+                            <i class="mdi mdi-plus fsz-10 cl-primary bg-primary-01 pd-1 round"></i>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <button class="bg-primary pd-2 wf fsz-10 corner-1 bd-none">Create Group</button>
+        </div>
+    </div>
+</div>
+
+
+@if (messageInbox)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <MessageInbox OnCancelMessageTab="CloseMessageInbox" Username="NYSC Benue Platoon 5" />
+    </div>
+}
+
+@code {
+    private bool messageInbox = false;
+
+    private void OpenMessageInbox()
+    {
+        messageInbox = true;
+    }
+
+    private void CloseMessageInbox()
+    {
+        messageInbox = false;
+    }
+}

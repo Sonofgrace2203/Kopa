@@ -1,0 +1,100 @@
+@using Kopa.Components.Shared
+
+@* Desktop / Larger View (wvg-5) *@
+<div class="wvg-5">
+    <div class="bg-black-04 flex shadow-border-1 flex-center align-center wf"
+         style="position: fixed; inset: 0; height: 100vh;">
+        <div class="wx-7 hx-55 bg-card shadow-border-1 corner-2 pd pdl-0" style="position: relative;">
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; top: 0; left: 0; right: 0;">
+                <div class="flex flex-center">
+                    <img src="icons/dodorice.jpeg" alt="" class="hx-03 wx-03 round mgr-2">
+                    <h2 class="fsz-13 cl-primary fw-bold">@Username</h2>
+                </div>
+                <i class="mdi mdi-close cl-primary text-right fsz-20 round pd-2 bg-primary-01"
+                   @onclick="CancelMessageTab"></i>
+            </div>
+
+            <div class="scroll-y hf">
+                <div class="wf pdt-1 scroll-y" style="position: relative;">
+                    <div class="scroll-y hf">
+                        <div class="wf pdt-5 pdb-5 scroll-y" style="position: relative;">
+                            <div class="wf pdt-15 pdb-15 scroll-y" style="position: relative;">
+                                @for (int i = 1; i <= 5; i++)
+                                {
+                                    @* <Comment @key="i" Level="0" MaxDepth="2" OnPostComment="HandlePostMessage" /> *@
+                                    <Message />
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; bottom: 0; left: 0; right: 0;">
+                <div class="wf">
+                    <ReplyInput OnReply="PostMessage" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Mobile / Smaller View (wvl-5) *@
+<div class="wvl-5" style="height: 100vh;">
+    <div class="bg-black-04 flex shadow-border-1 flex-center align-center wf"
+         style="position: fixed; inset: 0; height: 100vh;">
+        <div class="wf pd bg-card shadow-border-1 corner-2 pd pdl-0 mgt-15"
+             style="position: relative; height: 100vh; border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; top: 0; left: 0; right: 0; border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+                <div class="flex flex-center">
+                    <img src="icons/dodorice.jpeg" alt="" class="hx-03 wx-03 round mgr-2">
+                    <h2 class="fsz-13 cl-primary fw-bold">@Username</h2>
+                </div>
+                <i class="mdi mdi-close cl-primary text-right fsz-20 round pd-2 bg-primary-01"
+                   @onclick="CancelMessageTab"></i>
+            </div>
+
+            <div class="scroll-y hf">
+                <div class="wf pdt-1 scroll-y" style="position: relative;">
+                    <div class="scroll-y hf">
+                        <div class="wf pdt-5 pdb-5 scroll-y" style="position: relative;">
+                            <div class="wf pdt-13 pdb-16 scroll-y" style="position: relative;">
+                                @for (int i = 1; i <= 5; i++)
+                                {
+                                    @* <Comment @key="i" Level="0" MaxDepth="2" OnPostComment="HandlePostMessage" /> *@
+                                    <Message />
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; bottom: 0; left: 0; right: 0;">
+                <div class="wf">
+                    <ReplyInput OnReply="PostMessage" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public string Username { get; set; } = "";
+    
+    [Parameter] public EventCallback OnPostMessage { get; set; }
+    [Parameter] public EventCallback OnCancelMessageTab { get; set; }
+    
+    private async Task CancelMessageTab()
+    {
+        await OnCancelMessageTab.InvokeAsync();
+    }
+    private async Task PostMessage()
+    {
+        await OnPostMessage.InvokeAsync();
+    }
+}

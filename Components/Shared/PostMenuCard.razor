@@ -1,0 +1,47 @@
+<div class="wx-1 bg-card border-shadow-5  text-center">
+    <h4 class="fsz-10 bg-primary-01 pd cl-primary mg-1 shadow-border-1">Options</h4>
+
+    <div class="stack">
+        <button class="bdb pd wf bd-none bg-transparent fsz-10 shadow-border-1 flex flex-center" style="cursor: pointer;" @onclick="OpenOnClickBookmark">
+            <i class="mdi mdi-bookmark-outline fsz-15"></i>Bookmark
+        </button>
+        <button class="bdb pd wf bd-none bg-transparent fsz-10 shadow-border-1 flex flex-center" style="cursor: pointer;" @onclick="OpenOnClickPinPost">
+            <i class="mdi mdi-pin fsz-15"></i>Pin Post
+        </button>
+        <button class="bdb pd wf bd-none bg-transparent fsz-10 shadow-border-1 flex flex-center" style="cursor: pointer;" @onclick="OpenOnClickSharePost">
+            <i class="mdi mdi-share fsz-15"></i>Share Post
+        </button>
+        <button class="bdb pd wf bd-none bg-transparent fsz-10 shadow-border-1 flex flex-center" style="cursor: pointer;" @onclick="OpenOnClickCopyLink">
+            <i class="mdi mdi-content-copy fsz-15"></i>Copy Link
+        </button>
+    </div>
+</div>
+
+@code {
+    [Parameter] public EventCallback OnClickComment { get; set; }
+    [Parameter] public EventCallback OnClickBookmark { get; set; }
+    [Parameter] public EventCallback OnClickPinPost { get; set; }
+    [Parameter] public EventCallback OnClickSharePost { get; set; }
+    [Parameter] public EventCallback OnClickCopyLink { get; set; }
+
+    public async Task OpenOnClickComment()
+    {
+        await OnClickComment.InvokeAsync();
+    }
+    public async Task OpenOnClickBookmark()
+    {
+        await OnClickBookmark.InvokeAsync();
+    }
+    public async Task OpenOnClickPinPost()
+    {
+        await OnClickPinPost.InvokeAsync();
+    }
+    public async Task OpenOnClickSharePost()
+    {
+        await OnClickSharePost.InvokeAsync();
+    }
+    public async Task OpenOnClickCopyLink()
+    {
+        await OnClickCopyLink.InvokeAsync();
+    }
+}

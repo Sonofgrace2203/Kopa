@@ -1,0 +1,35 @@
+<div class="pdt-15 hf">
+    <div class="pd bg-card hf">
+        @for (int i = 1; i <= 20; i++)
+        {
+            <div class="flex flex-start pd bdb" @onclick="OpenMessageInbox">
+                <div class="flex flex-center">
+                    <img src="icons/dodorice.jpeg" alt="" class="wx-04 hx-04 round mgr-2">
+                    <h3 class="fsz-13">Adeyemi Adetunji</h3>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+
+@if (messageInbox)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <MessageInbox OnCancelMessageTab="CloseMessageInbox" Username="Adeyemi Adetunji" />
+    </div>
+}
+
+@code {
+    private bool messageInbox = false;
+
+    private void OpenMessageInbox()
+    {
+        messageInbox = true;
+    }
+
+    private void CloseMessageInbox()
+    {
+        messageInbox = false;
+    }
+}

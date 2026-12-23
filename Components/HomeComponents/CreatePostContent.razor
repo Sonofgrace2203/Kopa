@@ -1,0 +1,145 @@
+<div class="wvg-5">
+    <div class="bg-black-04 flex shadow-border-1 flex-center align-center wf"
+         style="position: absolute; height: 100vh;">
+        <div class="wx-7 hx-55 bg-card shadow-border-1 corner-2 pd" style="position: relative;">
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; top: 0; left: 0; right: 0;">
+                <h2 class="fsz-13 cl-primary fw-bold">Create Post</h2>
+                <i class="mdi mdi-close cl-primary text-right fsz-20 round pd-2 bg-primary-01"
+                   @onclick="CloseCreatePost"></i>
+            </div>
+
+            <div class="scroll-y hf">
+                <div class="wf pdt-19 scroll-y" style="position: relative;">
+                    <div class="wf hf bg-gray bd corner-2 text-left flex">
+                        <textarea type="text" class="wp-95 bg-gray mg-a hx-25 scroll-y bd-none corner-2 pd fsz-10"
+                                  placeholder="What's on your mind?" style="line-height: 18px;"></textarea>
+                    </div>
+
+                    <div class="flex flex-spacebetween">
+                        <div class="flex flex-start pd pdl-0">
+                            <button class="bg-gray bd corner-1 fsz-10 pd-2 wx-1 bd-none mgr-3 block">
+                                <i class="mdi mdi-picture-in-picture-bottom-right cl-success mgr-2"></i>Photo
+                            </button>
+
+                            <button class="bg-gray bd corner-1 fsz-10 pd-2 wx-1 bd-none mgr-3 block">
+                                <i class="mdi mdi-video cl-success mgr-2"></i>Video
+                            </button>
+
+                            <button class="bg-gray bd corner-1 fsz-10 pd-2 wx-1 bd-none mgr-3 block">
+                                <i class="mdi mdi-emoticon cl-success mgr-2"></i>Feeling
+                            </button>
+                        </div>
+
+                        <div class="pd pdr-0">
+                            <button class="bg-primary bd corner-1 fsz-10 pd-2 wx-1 bd-none mgr-3 block">
+                                <i class="mdi mdi-send cl-white mgr-2"></i>Send
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="">
+                    <h4 class="text-left pd-5 pdl-0 fsz-10">Add to your post (Optional)</h4>
+                    <div class="grid col-5">
+                        <img src="icons/dodorice.jpeg" alt="" class="wx-12 hx-12 corner-2">
+                        <div class="bg-gray corner-2 hx-12 wx-12 flex flex-center align-center">
+                            <i class="mdi mdi-camera fsz-25"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-spacearound flex-center wf bg-gray mgt-4 pd-1 pdl-0">
+                    <div class="flex flex-center ">
+                        <i class="mdi mdi-group fsz-20 mgr-3"></i>
+                        <h4 class="text-left mg-0 pdl-0 fsz-13">Share to Groups</h4>
+                    </div>
+
+                    <div class="wx-04 hx-02 corner-2 bg-gray bd pd-1">
+                        <div class="wx-02 hf bg-primary round"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="wvl-5">
+    <div class="bg-black-04 flex shadow-border-1 flex-center align-center wf">
+        <div class="mgt-2 bg-card shadow-border-1 corner-2 pd"
+             style="position: relative; height: 100vh; border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; top: 0; left: 0; right: 0; border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+                <h2 class="fsz-13 cl-primary fw-bold">Create Post</h2>
+                <i class="mdi mdi-close cl-primary text-right fsz-20 round pd-2 bg-primary-01"
+                   @onclick="CloseCreatePost"></i>
+            </div>
+
+            <div class="scroll-y hf">
+                <div class="wf pdt-19 scroll-y" style="position: relative;">
+                    <div class="wf hf bg-gray bd corner-2 text-left flex">
+                        <textarea type="text" class="wp-95 bg-gray mg-a hx-5 scroll-y bd-none corner-2 pd fsz-10"
+                                  placeholder="What's on your mind?" style="line-height: 18px;"></textarea>
+                    </div>
+
+                    <div class="flex flex-spacebetween">
+                        <div class="flex flex-start pd pdl-0">
+                            <button class="bg-gray bd corner-1 fsz-10 pd-2 wx-1 bd-none mgr-3 block">
+                                <i class="mdi mdi-picture-in-picture-bottom-right cl-success mgr-2"></i>Photo
+                            </button>
+
+                            <button class="bg-gray bd corner-1 fsz-10 pd-2 wx-1 bd-none mgr-3 block">
+                                <i class="mdi mdi-video cl-success mgr-2"></i>Video
+                            </button>
+
+                            <button class="bg-gray bd corner-1 fsz-10 pd-2 wx-1 bd-none mgr-3 block">
+                                <i class="mdi mdi-emoticon cl-success mgr-2"></i>Feeling
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pdr-0">
+                    <button class="bg-primary bd corner-1 fsz-10 pd-3 wf wx-1 bd-none mgr-3 block">
+                        <i class="mdi mdi-send cl-white mgr-2"></i>Send
+                    </button>
+                </div>
+
+                <div class="">
+                    <h4 class="text-left pd-5 pdl-0 fsz-10">Add to your post (Optional)</h4>
+                    <div class="grid gap-1 col-5">
+                        <img src="icons/dodorice.jpeg" alt="" class="wx-08 hx-08 corner-2">
+                        <div class="bg-gray corner-2 hx-08 wx-08 flex flex-center align-center">
+                            <i class="mdi mdi-camera fsz-25"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-spacearound flex-center wf bg-gray mgt-4 pd-1 pdl-0">
+                    <div class="flex flex-center ">
+                        <i class="mdi mdi-group fsz-20 mgr-3"></i>
+                        <h4 class="text-left mg-0 pdl-0 fsz-11">Share to Groups</h4>
+                    </div>
+
+                    <div class="wx-03 hx-01 corner-2 bg-gray bd pd-1">
+                        <div class="wx-01 hf bg-primary round"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+@code {
+    [Parameter] public EventCallback OnClose { get; set; }
+
+    private async Task CloseCreatePost()
+    {
+        await OnClose.InvokeAsync();
+    }
+}

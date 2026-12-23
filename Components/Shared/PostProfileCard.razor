@@ -1,0 +1,67 @@
+<div>
+    <div class="mgb-2 flex flex-end">
+        <button class="mdi mdi-close fsz-15 pd-2 bg-primary-02 cl-primary bd-none round shadow-border-3" style="cursor: pointer;" @onclick="ClosePostProfileCard"></button>
+    </div>
+
+    <div class="mawx-3 bg-card pdt pdl shadow-border-3 corner-2">
+        <div class="flex pd">
+            <div class="mgr-3">
+                <img src="icons/dodorice.jpeg" alt="" class="round wx-05 hx-05">
+            </div>
+
+            <div>
+                <div class="flex flex-spacebetween flex-center pdb-3">
+                    <div class="flex pd-2 flex-center">
+                        <div class="">
+                            <h4 class="mg-0 fsz-15">Blessing Okafor</h4>
+                            <div class="flex">
+                                <p class="mg-0 fsz-12 pd-0 flex flex-center">Propective corp</p>
+                            </div>
+                            <p class="fsz-10 mgt-2">Child of the most high God</p>
+
+                            <div class="mgt-2">
+                                <h2 class="fsz-11">Bio</h2>
+                                <p class="fsz-10">Kind and compassionate personality, love working and purpose filled...
+                                </p>
+                            </div>
+
+                            <div class="pd mgt flex fw-bold cl-primary bg-primary-01">
+                                <p class="fsz-12 mgr-1">1278 Followers</p>
+                                <i class="mdi mdi-star fsz-4 mgt-2 pdl-1 pdr-1"></i>
+                                <p class="fsz-12 mgl-1">512 Following</p>
+                            </div>
+
+                            <div class="pd pdl-0">
+                                <button class="corner-2 bg-primary pd pdl-5 pdr-5 bd-none shadow-border-3 fsz-12" style="cursor: pointer;"
+                                        @onclick="OpenOnClickConnect">Connect</button>
+                                <button
+                                class="corner-2 bg-primary-01 cl-primary shadow-border-1 pd pdl-5 pdr-5 bd-none fsz-12" style="cursor: pointer;"
+                                @onclick="OpenOnClickViewProfile">View Profile</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@code {
+    [Parameter] public EventCallback OnClickClosePostProfileCard { get; set; }
+    [Parameter] public EventCallback OnClickConnect { get; set; }
+    [Parameter] public EventCallback OnClickViewProfile { get; set; }
+
+    public async Task ClosePostProfileCard()
+    {
+        await OnClickClosePostProfileCard.InvokeAsync();
+    }
+    public async Task OpenOnClickConnect()
+    {
+        await OnClickConnect.InvokeAsync();
+    }
+    public async Task OpenOnClickViewProfile()
+    {
+        await OnClickViewProfile.InvokeAsync();
+    }
+}

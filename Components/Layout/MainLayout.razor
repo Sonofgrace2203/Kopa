@@ -1,0 +1,181 @@
+﻿@inherits LayoutComponentBase
+@using Kopa.Components.HomeComponents
+
+<div class="flex wvg-5 bg-primary-01 hf">
+    <div class="mg-a flex" style="width: 1200px;">
+        <div>
+            <div class="shadow border-5 pos-fix t-0 l-0 r-0 z-10">
+                <HomeTopBar OnOpenNotifications="OpenNotifications" OnOpenMessaging="OpenMessaging" />
+            </div>
+        </div>
+
+        <div class="wx-3 sideContainer">
+            <NavMenu />
+        </div>
+
+        <main class="wf pd-2 mg-a">
+            <div class="" style="height: 100vh;">
+                <div class="flex flex-spacebetween mgl--30">
+                    <div class="wx-7 mgt-7 mg-a scroll-y" style="height: 100vh;">
+                        <div class="flex">
+                            <div class="wx-5 mg-a mgr-20">
+                                @Body
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sideContainer" style="height: 100vh;">
+                        <div class="wx-3  mgt-5 mgb-2 pdr flex">
+                            <div class="mg-a">
+                                <HomeSideContainer />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>   
+    </div>
+</div>
+
+
+
+
+<div class="wvl-5 pd-0 bg-primary-01">
+    <div class="sidebar shadow-border-5" style="position: fixed; bottom: 0; left: 0; right: 0; z-index: 15;">
+        <NavMenu />
+    </div>
+
+    <div>
+        <div class="mgb-1 shadow border-5 pos-fix t-0 l-0 r-0 z-10">
+            <HomeTopBar OnOpenNotifications="OpenNotifications" OnOpenMessaging="OpenMessaging" />
+        </div>
+    </div>
+
+    <main class="">
+        <div class="pd-2">
+            @Body
+        </div>
+    </main>
+</div>
+
+@* <div id="blazor-error-ui" data-nosnippet>
+    An unhandled error has occurred.
+    <a href="." class="reload">Reload</a>
+    <span class="dismiss">🗙</span>
+</div> *@
+
+
+
+@if (createPostTab)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <CreatePostContent OnClose="CloseCreatePost" />
+    </div>
+}
+
+@if (notificationTab)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <Notifications OnClose="CloseNotifications" OnOpenNotificationPost="OpenOpenNotificationTab" />
+    </div>
+}
+
+@if (openNotificationTab)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <OpenNotification OnCancelOpenNotificationTab="CancelOpenNotificationTab" />
+    </div>
+}
+
+@if (messagingTab)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        @* <Messaging OnClose="CloseMessaging" OnOpenMessageInbox="OpenMessageInbox" /> *@
+        <MessagesChats OnCancelMessageTab="CloseMessaging" />
+    </div>
+}
+
+@if (messageInbox)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <MessageInbox OnCancelMessageTab="CloseMessageInbox" />
+    </div>
+}
+
+@if (commentTab)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        @* <PostsComment OnCancelCommentTab="CancelCommentTab" OnCommentReply="CommentReply"
+                          CommentReply="@commentReply" /> *@
+
+        <PostsComment OnCancelCommentTab="CancelCommentTab" />
+    </div>
+}
+
+@code {
+    private bool commentTab = false;
+    private bool notificationTab = false;
+    private bool openNotificationTab = false;
+    private bool messagingTab = false;
+    private bool messageInbox = false;
+    private bool createPostTab = false;
+
+    private void CancelCommentTab()
+    {
+        commentTab = false;
+    }
+
+    private void OpenCommentTab()
+    {
+        commentTab = true;
+    }
+
+    private void OpenNotifications()
+    {
+        notificationTab = true;
+    }
+
+    private void CloseNotifications()
+    {
+        notificationTab = false;
+    }
+
+    private void OpenOpenNotificationTab()
+    {
+        openNotificationTab = true;
+    }
+
+    private void CancelOpenNotificationTab()
+    {
+        openNotificationTab = false;
+    }
+
+    private void OpenMessaging()
+    {
+        messagingTab = true;
+    }
+
+    private void CloseMessaging()
+    {
+        messagingTab = false;
+    }
+
+    private void OpenMessageInbox()
+    {
+        messageInbox = true;
+    }
+
+    private void CloseMessageInbox()
+    {
+        messageInbox = false;
+    }
+
+    private void OpenCreatePost()
+    {
+        createPostTab = true;
+    }
+
+    private void CloseCreatePost()
+    {
+        createPostTab = false;
+    }
+}

@@ -1,0 +1,118 @@
+<div class="flex flex-center mgr-0 wvg-5">
+    <div class="flex flex-center mgr-1">
+        @if (!openSearchInput)
+        {
+            <button class="mdi mdi-magnify bg-transparent bd-none fsz-25 mg-0 pdr-2" @onclick="OpenSearchInput"></button>
+        }
+        else
+        {
+            <div class="stack">
+                <div class="flex flex-center">
+                    <button class="mdi mdi-close bg-primary-01 bd-none round pd-1 fsz-10 wx-02 hx-02 pd-1 mg-0"
+                            @onclick="CloseSearchInput"></button>
+
+                    <input type="text" placeholder="find people..." class="wx-3 bg-gray bd-none pd-3 corner-2 mgl-1"
+                           style="display: @(openSearchInput ? "block" : "none")">
+                </div>
+
+                <div class="pos-rel mgt-2">
+                    <div class="wx-32 mahx-5 pd bg-card shadow-border-5 pos-fix">
+                        <div>
+                            <p class="mg-0 fsz-13 text-center pd-2 bg-gray">Search result for <i>Adeyemi
+                                Adetunji</i></p>
+                            </div>
+                            <div class="mahx-45 scroll-y">
+                                @for (int i = 1; i <= 20; i++)
+                                {
+                                    <div class="flex flex-start wf">
+                                        <div class="flex flex-center pd-1 bdb bd-gray">
+                                            <img src="icons/dodorice.jpeg" alt="" class="hx-03 wx-03 round mgr-1">
+                                            <div class="pd-1">
+                                                <h4 class="mg-0 fsz-10">Adeyemi Adetunji</h4>
+                                                <p class="mg-0 fsz-10 op-5">Son of the most high is here... connect with
+                                                    me
+                                                    and lets enjoy service year.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+
+
+
+        <div class="flex flex-center mgr-0 wvl-5">
+            <div class="flex flex-center mgr-1">
+                @if (!openSearchInput)
+                {
+                    <button class="mdi mdi-magnify bg-transparent bd-none fsz-25 mg-0 pdr-2" @onclick="OpenSearchInput"></button>
+                }
+                else
+                {
+                    <div class="stack">
+                        <div class="flex">
+                            <div class="mg-a">
+                                <div class="flex flex-center bg-card" style="position: fixed; top: 20px; left: 0; right: 0; z-index: 15px;">
+                                    <button class="mdi mdi-close bg-primary-01 bd-none round pd-1 fsz-10 wx-02 hx-02 pd-1 mg-0"
+                                            @onclick="CloseSearchInput"></button>
+
+                                    <input type="text" placeholder="find people..." class="wx-3 bg-gray bd-none pd-3 corner-2 mgl-1"
+                                           style="display: @(openSearchInput ? "block" : "none")">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pos-rel mgt-2">
+                            <div class="mahx-7 pd bg-card shadow-border-5 pos-fix l-0 r-0" style="top: 72px;">
+                                <div class="">
+                                    <p class="mg-0 fsz-13 text-center pd-2 bg-gray">Search result for <i>Adeyemi
+                                        Adetunji</i></p>
+                                    </div>
+                                    <div class="mahx-65 scroll-y">
+                                        @for (int i = 1; i <= 20; i++)
+                                        {
+                                            <div class="flex flex-start wf pd">
+                                                <div class="flex flex-center pd-1 bdb bd-gray">
+                                                    <img src="icons/dodorice.jpeg" alt="" class="hx-03 wx-03 round mgr-1">
+                                                    <div class="pd-1">
+                                                        <h4 class="mg-0 fsz-10">Adeyemi Adetunji</h4>
+                                                        <p class="mg-0 fsz-10 op-5">Son of the most high is here... connect with
+                                                            me
+                                                            and lets enjoy service year.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                    @* <button class="mdi mdi-bell bg-transparent bd-none fsz-25 mg-0 pdr-3"
+                            @onclick="() => OnOpenNotifications.InvokeAsync()"></button>
+                    <img src="icons/dodorice.jpeg" alt="" class="round hx-03 wx-03"> *@
+                </div>
+
+
+@code {
+    private bool openSearchInput = false;
+    [Parameter] public EventCallback OnOpenNotifications { get; set; }
+    [Parameter] public EventCallback OnOpenMessaging { get; set; }
+
+    private void OpenSearchInput()
+    {
+        openSearchInput = true;
+    }
+
+    private void CloseSearchInput()
+    {
+        openSearchInput = false;
+    }
+}

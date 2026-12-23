@@ -1,0 +1,118 @@
+<div class="bg-card corner-2 shadow-border-1 wvg-5">
+    <div class="pd-2">
+        <div class="flex flex-spacebetween flex-center pdb-3">
+            <div class="flex pd-2 flex-center">
+                <img src="icons/dodorice.jpeg" alt="" class="round hx-03 wx-03 mgr-3">
+
+                <div class="">
+                    <h4 class="mg-0 fsz-12">Blessing Okafor</h4>
+                    <div class="flex">
+                        <p class="mg-0 fsz-10 pd-0 flex flex-center">Propective corp</p>
+                        <i class="mdi mdi-star fsz-4 mgt-2 pdl-1 pdr-1"></i>
+                        <p class="mg-0 fsz-10 pd-0">2h ago</p>
+                        <i class="mdi mdi-star fsz-4 mgt-2 pdl-1 pdr-1"></i>
+                        <p class="mg-0 fsz-10 pd-0">Lagos</p>
+                    </div>
+                </div>
+            </div>
+            <i class="mdi mdi-dots-vertical"></i>
+        </div>
+    </div>
+
+    <div class="mgt--3">
+        <h6 class="fsz-13 mg-0 fw-bold pd">EXCELLENCE IS NOT ABOUT IMPRESSING PEOPLE </h6>
+        
+        <p class="mgt--5 pd pdb-0 fsz-13" style="line-height: 20px;">Don't build a life that looks impressive to people just to prove that you're growing
+            but build life based on progress, build the one that is actually making progress.
+            More also. Don't make visibility the proof that you're making progress. Visibility is not the same as
+            capacity, and recognition is not the same as fruitfulness.
+            Genuine growth is not always photogenic. It happens in your thinking, discipline, character, competence, and
+            ability to take responsibility.
+            You can be highly visible and poorly prepared. You can also be relatively unknown and deeply developed.
+            So, you don't become excellent only when someone important is watching, but choose to become excellent in
+            all you do by repeatedly doing well in everything, including your work, communication, service, business,
+            etc..</p>
+        </div>
+
+        <div class="flex flex-spacearound">
+            <button class="flex mg-0 flex-center wf pd-4 bg-gray-02 bd-none">
+                <i class="mdi mdi-thumb-up-outline fsz-18 pdr-2"></i>
+                <p class="mg-0 fsz-15">243</p>
+            </button>
+
+            <button class="flex flex-center wf pd-4 bg-gray-02 bd-none" @onclick="OpenCommentTab">
+                <i class="mdi mdi-comment-outline fsz-18 pdr-2"></i>
+                <p class="mg-0 fsz-15">243</p>
+            </button>
+
+            <button class="flex flex-center wf pd-4 bg-gray-02 bd-none">
+                <i class="mdi mdi-share-outline fsz-18 pdr-2"></i>
+                <p class="mg-0 fsz-15">243</p>
+            </button>
+        </div>
+    </div>
+
+
+<div class="bg-card corner-2 shadow-border-1 wvl-5">
+    <div class="pd-2">
+        <div class="flex flex-spacebetween flex-center pdb-3">
+            <div class="flex flex-center pd-2">
+                <img src="icons/dodorice.jpeg" alt="" class="round hx-03 wx-03 mgr-3">
+
+                <div>
+                    <h4 class="mg-0 fsz-12">Blessing Okafor</h4>
+                    <div class="flex">
+                        <p class="mg-0 fsz-10 pd-0 flex flex-center">Propective corp</p>
+                        <i class="mdi mdi-star fsz-4 mgt-2 pdl-1 pdr-1"></i>
+                        <p class="mg-0 fsz-10 pd-0">2h ago</p>
+                        <i class="mdi mdi-star fsz-4 mgt-2 pdl-1 pdr-1"></i>
+                        <p class="mg-0 fsz-10 pd-0">Lagos</p>
+                    </div>
+                </div>
+            </div>
+            <i class="mdi mdi-dots-vertical"></i>
+        </div>
+    </div>
+
+    <div class="mgt--3">
+        <h6 class="fsz-11 mg-0 fw-bold pd">EXCELLENCE IS NOT ABOUT IMPRESSING PEOPLE </h6>
+        
+        <p class="mgt--5 pd pdb-0 fsz-11" style="line-height: 20px;">Don't build a life that looks impressive to people just to prove that you're growing
+            but build life based on progress, build the one that is actually making progress.
+            More also. Don't make visibility the proof that you're making progress. Visibility is not the same as
+            capacity, and recognition is not the same as fruitfulness.
+            Genuine growth is not always photogenic. It happens in your thinking, discipline, character, competence, and
+            ability to take responsibility.
+            You can be highly visible and poorly prepared. You can also be relatively unknown and deeply developed.
+            So, you don't become excellent only when someone important is watching, but choose to become excellent in
+            all you do by repeatedly doing well in everything, including your work, communication, service, business,
+            etc..</p>
+        </div>
+
+        <div class="flex flex-spacearound">
+            <button class="flex mg-0 flex-center wf pd-4 bg-gray-02 bd-none">
+                <i class="mdi mdi-thumb-up-outline fsz-15 pdr-2"></i>
+                <p class="mg-0 fsz-13">243</p>
+            </button>
+
+            <button class="flex flex-center wf pd-4 bg-gray-02 bd-none" @onclick="OpenCommentTab">
+                <i class="mdi mdi-comment-outline fsz-15 pdr-2"></i>
+                <p class="mg-0 fsz-13">243</p>
+            </button>
+
+            <button class="flex flex-center wf pd-4 bg-gray-02 bd-none">
+                <i class="mdi mdi-share-outline fsz-15 pdr-2"></i>
+                <p class="mg-0 fsz-13">243</p>
+            </button>
+        </div>
+    </div>
+
+
+@code {
+    [Parameter] public EventCallback OnOpenCommentTab { get; set; }
+
+    public async Task OpenCommentTab()
+    {
+        await OnOpenCommentTab.InvokeAsync();
+    }
+}

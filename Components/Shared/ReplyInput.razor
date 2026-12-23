@@ -1,0 +1,15 @@
+<div class="flex flex-spacebetween wf">
+    <img src="icons/dodorice.jpeg" alt="" class="hx-03 wx-03 round mgr-2">
+    <input type="text" placeholder="comment as Blessing Okafor..." class="bg-primary-01 corner-2 wf bd-none pd mgr-2">
+    <button class="bg-primary-01 mdi mdi-microphone-outline cl-primary mgr-2 corner-1 bd-none pd fsz-12 round"></button>
+    <button class="bg-primary mdi mdi-send corner-1 bd-none pd fsz-12 round" @onclick="HandleOnReply"></button>
+</div>
+
+@code {
+    [Parameter] public EventCallback OnReply { get; set; }
+
+    public async Task HandleOnReply()
+    {
+        await OnReply.InvokeAsync();
+    }
+}

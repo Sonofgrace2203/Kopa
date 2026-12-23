@@ -1,0 +1,163 @@
+<div class="pd pdt-0">
+    <div class="">
+        <div class="flex flex-start wx-35 pd">
+            <p class="mg-0 bg-success-01 corner-2 pd fsz-12" style="position: relative;">Hello?
+                <i class="fsz-10" style="position: absolute; bottom: -14px; left: 0px">7:45am</i>
+            </p>
+        </div>
+    </div>
+
+    <div class="wf flex flex-end pd pdb-0">
+        <div class="flex flex-end wx-35 pd">
+            <p class="mg-0 bg-gray corner-2 pd fsz-12 text-left" style="position: relative;">Hi, how are you doing?
+                <i class="fsz-10" style="position: absolute; bottom: -14px; right: 0px">7:45am</i>
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="pd pdt-0">
+    <div class="">
+        <div class="flex flex-start wx-35 pd">
+            <p class="mg-0 bg-success-01 corner-2 pd fsz-12 text-left" style="position: relative;">How are you doing today? have you gone for the
+                interview you talked about? how did it go and hope you were not bombard with lots of questions. I really
+                wish you the best in this stage and i believe God to do great things in your life.
+                <i class="fsz-10" style="position: absolute; bottom: -14px; left: 0px">7:45am</i>
+            </p>
+        </div>
+    </div>
+
+    <div class="wf flex flex-end pd pdb-0">
+        <div class="flex flex-end wx-35 pd">
+            <p class="mg-0 bg-gray corner-2 pd fsz-12 text-left" style="position: relative;">How are you doing today? have you gone for the interview you
+                talked about? how did it go and hope you were not bombard with lots of questions. I really wish you the
+                best in this stage and i believe God to do great things in your life.
+                <i class="fsz-10" style="position: absolute; bottom: -14px; right: 0px">7:45am</i>
+            </p>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+@* 
+<div class="bd mgl-3 mgt-3 corner-2">
+    <div class="flex bg-gray shadow-border-3 pd bd">
+        <img src="icons/dodorice.jpeg" alt=""
+             class="hx-03 wx-03 round mgr-2">
+
+        <div class="wf">
+            <h3 class="fsz-10 pd-2 pdl-0 mg-0 text-left">
+                Blessing Okafor
+            </h3>
+
+            <div class="pd bg-primary-01 corner-2">
+                <p class="fsz-12 op-8 text-left">
+                    Join us in our weekend meal preparation... Join us
+                    in our weekend meal preparation...
+                </p>
+
+                <i class="fsz-9 block text-right pd-1 mgr-10 mgt-2 fw-bold">
+                    29mins ago
+                </i>
+            </div>
+
+            <div class="flex flex-spacebetween">
+                <div class="flex flex-spacearound wx-3">
+                    <button class="flex flex-center wf pd-2 bg-gray-02 bd-none">
+                        <i class="mdi mdi-thumb-up-outline fsz-10 pdr-2"></i>
+                        <p class="mg-0 fsz-9">243</p>
+                    </button>
+
+                    <button class="flex flex-center wf pd-2 bg-gray-02 bd-none"
+                            @onclick="ToggleReply">
+                        <i class="mdi mdi-comment-outline fsz-10 pdr-2"></i>
+                        <p class="mg-0 fsz-9">243</p>
+                    </button>
+
+                    <button class="flex flex-center wf pd-2 bg-gray-02 bd-none">
+                        <i class="mdi mdi-share-outline fsz-10 pdr-2"></i>
+                        <p class="mg-0 fsz-9">243</p>
+                    </button>
+                </div>
+
+                @if (Level < MaxDepth)
+                {
+                    <div>
+                        <i class="mdi @(subComment ? "mdi-arrow-up" : "mdi-arrow-down") fsz-8 bg-primary-01 round pd-1"
+                           @onclick="ToggleSubComment"></i>
+                    </div>
+                }
+            </div>
+
+            @if (showReply)
+            {
+                <div class="mgb-2 pd-5 flex flex-spacebetween flex-center">
+                    <img src="icons/dodorice.jpeg" alt=""
+                         class="hx-03 wx-03 round mgr-2">
+
+                    <input type="text"
+                           @bind="replyText"
+                           @bind:event="oninput"
+                           placeholder="Reply as Blessing Okafor..."
+                           class="bg-primary-01 corner-2 wf bd-none pd mgr-2">
+
+                    <button class="bg-primary-05 cl-white mdi mdi-send corner-1 bd-none pd fsz-12 round"
+                            @onclick="PostReply"></button>
+                </div>
+            }
+        </div>
+    </div>
+
+    @if (subComment && Level < MaxDepth)
+    {
+        @for (int i = 1; i <= 3; i++)
+        {
+            <Comment @key="i"
+                     Level="@(Level + 1)"
+                     MaxDepth="@MaxDepth"
+                     OnPostComment="OnPostComment" />
+        }
+    }
+</div>
+
+@code {
+    private bool subComment = false;
+    private bool showReply = false;
+    private string replyText = string.Empty;
+
+    [Parameter] public int Level { get; set; } = 0;
+    [Parameter] public int MaxDepth { get; set; } = 2;
+
+    [Parameter] public EventCallback<string> OnPostComment { get; set; }
+
+    private void ToggleSubComment()
+    {
+        subComment = !subComment;
+    }
+
+    private void ToggleReply()
+    {
+        showReply = !showReply;
+    }
+
+    private async Task PostReply()
+    {
+        if (string.IsNullOrWhiteSpace(replyText))
+            return;
+
+        await OnPostComment.InvokeAsync(replyText);
+
+        replyText = string.Empty;
+        showReply = false;
+    }
+} *@

@@ -1,0 +1,56 @@
+@inject NavigationManager Nav
+
+<div class="bg-card">
+    <div class="pd-3 bg-card shadow-border-5">
+        <div class="flex flex-spacebetween flex-center">
+            <div class="flex flex-spacebetween">
+                <h1 class="fsz-25 wvg-5 mgl-0 fw-bold cl-primary">KopaConnect</h1>
+                <h1 class="fsz-20 wvl-5 mgl-0 fw-bold cl-primary">KopaConnect</h1>
+            </div>
+
+            <div class="wx-25 flex flex-spacebetween wvg-5">
+                <button class="mdi mdi-home-outline bg-transparent bd-none fsz-28 mg-0 pdr-3"
+                        @onclick='() => Nav.NavigateTo("")'></button>
+                <button class="mdi mdi-wallet-travel bg-transparent bd-none fsz-28 mg-0 pdr-3"></button>
+                <button class="mdi mdi-chat-outline bg-transparent bd-none fsz-28 mg-0 pdr-3"
+                        @onclick="() => OnOpenMessaging.InvokeAsync()"></button>
+            </div>
+
+            <div class="flex">
+                <SearchPeople />
+
+                <div class="mgr-2">
+                    <button class="mdi mdi-bell bg-transparent bd-none fsz-25 mg-0 pdr-3"
+                            @onclick="() => OnOpenNotifications.InvokeAsync()"></button>
+                </div>
+                <img src="icons/dodorice.jpeg" alt="" class="round hx-03 wx-03">
+            </div>
+        </div>
+
+        <div class="wvl-5">
+            <div class="wf flex flex-spacearound bg-card pdt-5 pdb-1 bdt bdw-2 bd-gray">
+                <button class="mdi mdi-home-outline bg-transparent bd-none fsz-25 mg-0 pdr-3"
+                        @onclick='() => Nav.NavigateTo("")'></button>
+                <button class="mdi mdi-wallet-travel bg-transparent bd-none fsz-25 mg-0 pdr-3"></button>
+                <button class="mdi mdi-chat-outline bg-transparent bd-none fsz-25 mg-0 pdr-3"
+                        @onclick="() => OnOpenMessaging.InvokeAsync()"></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private bool openSearchInput = false;
+    [Parameter] public EventCallback OnOpenNotifications { get; set; }
+    [Parameter] public EventCallback OnOpenMessaging { get; set; }
+
+    private void OpenSearchInput()
+    {
+        openSearchInput = true;
+    }
+
+    private void CloseSearchInput()
+    {
+        openSearchInput = false;
+    }
+}
