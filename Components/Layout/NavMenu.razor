@@ -114,24 +114,24 @@
                 <div class="mgb-2 flex flex-start pd-2" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("")'>
                     <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href=""
                              Match="NavLinkMatch.All">
-                        <img src="icons/NavMenuIcons/Home.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2">
-                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Home</span>
+                        <img src="icons/NavMenuIcons/Home.png" alt="" class="wx-04 hx-04 mgr-3 pdt-2">
+                        @* <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Home</span> *@
                     </NavLink>
                 </div>
 
                 <div class="mgb-2 flex flex-start pd-2" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("")'>
                     <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href=""
                              Match="NavLinkMatch.All">
-                        <img src="icons/NavMenuIcons/Market.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2">
-                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Market</span>
+                        <img src="icons/NavMenuIcons/Market.png" alt="" class="wx-04 hx-04 mgr-3 pdt-2">
+                        @* <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Market</span> *@
                     </NavLink>
                 </div>
 
                 <div class="mgb-2 flex flex-start pd-2" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("Community")'>
                     <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href="Community"
                              Match="NavLinkMatch.All">
-                        <img src="icons/NavMenuIcons/community.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2">
-                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Community</span>
+                        <img src="icons/NavMenuIcons/community.png" alt="" class="wx-04 hx-04 mgr-3 pdt-2">
+                        @* <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Community</span> *@
                     </NavLink>
                 </div>
 
@@ -139,8 +139,8 @@
                      @onclick='() => Nav.NavigateTo("Profile")'>
                     <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href="Profile"
                              Match="NavLinkMatch.All">
-                        <img src="icons/NavMenuIcons/profilecorper.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2">
-                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Profile</span>
+                        <img src="icons/NavMenuIcons/profilecorper.png" alt="" class="wx-04 hx-04 mgr-3 pdt-2">
+                        @* <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Profile</span> *@
                     </NavLink>
                 </div>
 
@@ -156,8 +156,8 @@
                     <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href=""
                              Match="NavLinkMatch.All">
                         @* <img src="icons/NavMenuIcons/Setting.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2"> *@
-                        <i class="mdi mdi-menu fsz-35 pdt-2 mgb-2"></i>
-                        <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Menu</span>
+                        <i class="mdi mdi-menu fsz-35 pdt-2"></i>
+                        @* <span class="fsz-10 cl-primary fw-bold" aria-hidden="true">Menu</span> *@
                     </NavLink>
                 </div>
 
@@ -181,9 +181,9 @@
                                 @onclick="CloseMoreMenu"></button>
                     </div>
 
-                    <div class="pdt-25 scroll" style="height: 100vh;">
+                    <div class="pdt-22 scroll" style="height: 100vh;">
                         <div class="flex flex-start">
-                            <div class="flex flex-center corner-2 mgb-2" style="margin-top: 0.2rem;">
+                            <div class="flex flex-center corner-2 mgb-2">
                                 <img src="icons/dodorice.jpeg" alt="" class="wx-05 hx-05 round pd">
 
                                 <div class="">
@@ -194,7 +194,7 @@
                         </div>
 
                         <div class="hf scroll">
-                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                            <div class="mgb-2 bdb flex flex-start" style="cursor: pointer;"
                                  @onclick='() => Nav.NavigateTo("")'>
                                 <div class="flex flex-spacebetween flex-center wf">
                                     <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
@@ -206,7 +206,7 @@
                                 </div>
                             </div>
 
-                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                            <div class="mgb-2 bdb flex flex-start" style="cursor: pointer;"
                                  @onclick='() => Nav.NavigateTo("")'>
                                 <div class="flex flex-spacebetween flex-center wf">
                                     <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
@@ -218,7 +218,7 @@
                                 </div>
                             </div>
 
-                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                            <div class="mgb-2 bdb flex flex-start" style="cursor: pointer;"
                                  @onclick='() => Nav.NavigateTo("Community")'>
                                 <div class="flex flex-spacebetween flex-center wf">
                                     <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
@@ -230,7 +230,7 @@
                                 </div>
                             </div>
 
-                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                            <div class="mgb-2 bdb flex flex-start" style="cursor: pointer;"
                                  @onclick='() => Nav.NavigateTo("Profile")'>
                                 <div class="flex flex-spacebetween flex-center wf">
                                     <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
@@ -242,7 +242,7 @@
                                 </div>
                             </div>
 
-                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                            <div class="mgb-2 bdb flex flex-start" style="cursor: pointer;"
                                  @onclick='() => Nav.NavigateTo("")'>
                                 <div class="flex flex-spacebetween flex-center wf">
                                     <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
@@ -253,7 +253,7 @@
                                     <i class="mdi mdi-chevron-right fsz-35 op-3"></i>
                                 </div>
                             </div>
-                            <div class="mgb-2 pd bdb flex flex-start" style="cursor: pointer;"
+                            <div class="mgb-2 bdb flex flex-start" style="cursor: pointer;"
                                  @onclick='() => Nav.NavigateTo("")'>
                                 <div class="flex flex-spacebetween flex-center wf">
                                     <NavLink class="nav-link cl-black flex flex-center" style="text-decoration: none;"
@@ -265,10 +265,10 @@
                                 </div>
                             </div>
 
-                            <div class="pd pdl-0 corner-2">
+                            <div class="pd mg pdl-0 corner-2">
                                 <h4 class="pd pdl-0 fsz-12 bdb">My Communities</h4>
 
-                                <div class="hx-15 scroll">
+                                <div class="hx-2 scroll">
                                     @for (int i = 1; i <= 5; i++)
                                     {
                                         <div class="pd-2 bg-card corner-2 flex flex-start mgb-2"
@@ -282,11 +282,11 @@
                                 </div>
                             </div>
 
-                            <div class="bg-fatal-01 text-center pd mgb-2 corner-2">
-                                <NavLink class="nav-link cl-fatal fw-bold" style="text-decoration: none;" href="weather">
-                                    <i class="mdi mdi-logout fsz-15"></i>
-                                    <span class="" aria-hidden="true">Logout</span>
-                                </NavLink>
+                            <div class="bg-gray text-center pd mgb-2 corner-2">
+                                <NavLink class="nav-link cl-black fw-bold" style="text-decoration: none;" href="weather">
+                                    <i class="mdi mdi-logout fsz-13"></i>
+                                    <span class="fsz-12" aria-hidden="true">Logout</span>
+                                </NavLink> 
                             </div>
                         </div>
                     </div>

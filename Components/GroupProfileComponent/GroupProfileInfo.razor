@@ -1,5 +1,74 @@
 @using Kopa.Components.Shared.ProfileCard
-<div class="corner-2 bg-card pd">
+
+<div class="corner-2 bg-card pd wvg-5">
+    <div class="pd-5 flex flex-spacebetween flex-center bdb">
+        <div class="wvg-5">
+            <h3 class="fsz-20">About Info</h3>
+            <p class="fsz-13">Know more about Adeyemi Adetunji</p>
+        </div>
+
+        <div class="wvl-5 mgl--3">
+            <h3 class="fsz-18">About Info</h3>
+            <p class="fsz-11">Know more about Adeyemi Adetunji</p>
+        </div>
+
+        <div class="bg-primary-01 wx-03 hx-03 round align-center flex mgr--3">
+            <button class="mdi mdi-pencil-outline fsz-20 bg-transparent round bd-none"></button>
+        </div>
+    </div>
+
+    <div class="wf scroll-x">
+        <button class="bg-gray pd bd-none fsz-10" @onclick="ShowPersonalInfo">Personal Info</button>
+        <button class="bg-gray pd bd-none fsz-10" @onclick="ShowEducationInfo">Education & Career</button>
+        <button class="bg-gray pd bd-none fsz-10" @onclick="ShowNYSCInfo">NYSC Info</button>
+        <button class="bg-gray pd bd-none fsz-10" @onclick="ShowProfInfo">Professional Info</button>
+    </div>
+
+    @if (showPersonalInfo)
+    {
+        <div>
+            <PersonalInfo />
+        </div>
+    }
+
+    @if (showEducationInfo)
+    {
+        <div>
+            <EducationCareerInfo />
+        </div>
+    }
+
+    @if (showNYSCInfo)
+    {
+        <div>
+            <NYSCInfo />
+        </div>
+    }
+
+    @if (showProfInfo)
+    {
+        <div>
+            <ProfessionalInfo />
+        </div>
+    }
+
+    <div class="pd text-center mgt-5 wvg-5">
+        <p class="fsz-11 fw-bold"> Copy profile link and share with others to join corperconnect</p>
+        <button
+            class="mdi mdi-content-copy bg-gray bd-none wf pd-2 corner-2 fsz-10">https://corperconnect.com/Adeyemi-Adetunji/1283722993377288217
+        </button>
+    </div>
+
+    <div class="pd text-center mgt-5 wvl-5">
+        <p class="fsz-9 fw-bold"> Copy profile link and share with others to join corperconnect</p>
+        <button
+            class="mdi mdi-content-copy bg-gray bd-none wf pd-2 corner-2 fsz-8">https://corperconnect.com/Adeyemi-Adetunji/1283722993377288217
+        </button>
+    </div>
+</div>
+
+
+<div class="wvl-5 mgb-1 bg-card pd">
     <div class="pd-5 flex flex-spacebetween flex-center bdb">
         <div class="wvg-5">
             <h3 class="fsz-20">About Info</h3>

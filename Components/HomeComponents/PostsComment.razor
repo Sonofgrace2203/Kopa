@@ -42,10 +42,10 @@
 <div class="wvl-5" style="height: 100vh;">
     <div class="bg-black-04 flex shadow-border-1 flex-center align-center wf"
          style="position: fixed; inset: 0; height: 100vh;">
-        <div class="wf pd bg-card shadow-border-1 corner-2 pd pdl-0 mgt-15"
-             style="position: relative; height: 100vh; border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
-            <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
-                 style="position: absolute; top: 0; left: 0; right: 0; border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+        <div class="wf pd bg-card shadow-border-1 pd pdl-0"
+             style="position: relative; height: 100vh;">
+            <div class="mgb-2 mgt-3 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
+                 style="position: absolute; top: 0; left: 0; right: 0;">
                 <h2 class="fsz-13 cl-primary fw-bold">Comments</h2>
                 <i class="mdi mdi-close cl-primary text-right fsz-20 round pd-2 bg-primary-01"
                    @onclick="CancelCommentTab"></i>
@@ -55,7 +55,7 @@
                 <div class="wf pdt-1 scroll-y" style="position: relative;">
                     <div class="scroll-y hf">
                         <div class="wf pdb-5 scroll-y" style="position: relative;">
-                            <div class="wf pdt-15 pdb-20 scroll-y" style="position: relative;">
+                            <div class="wf pdt-18 pdb-20 scroll-y" style="position: relative;">
                                 @for (int i = 1; i <= 7; i++)
                                 {
                                     <Comment @key="i" Level="0" MaxDepth="2" OnPostComment="HandlePostComment" />

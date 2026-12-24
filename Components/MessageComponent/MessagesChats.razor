@@ -100,7 +100,7 @@
 
 <div class="wvl-5">
     <div class="bg-black-04 flex shadow-border-1 wf" style="position: absolute; top: 0; z-index: 100; height: 100vh;">
-        <div class="wf bg-card shadow-border-1 corner-2 pd" style="position: relative; height: 100vh; cursor: pointer;"
+        <div class="wf bg-card shadow-border-1 corner-2 pd" style="position: relative; cursor: pointer;"
              @onclick="OpenMessageInbox">
             <div class="mgb-2 pd flex flex-spacebetween shadow-border-2 flex-center bg-card z-10"
                  style="position: absolute; top: 0; left: 0; right: 0;">
@@ -129,7 +129,7 @@
                 }
             </div>
 
-            <div class="pos-abs b-0 l-0 r-0 bg-card shadow-border-5 text-center flex"
+            <div class="pd-2 pos-abs b-0 l-0 r-0 bg-card shadow-border-5 text-center flex"
                  style="border-bottom-left-radius: 1rem; border-bottom-right-radius: 1rem; z-index: 20px">
                 <span class="flex flex-center wf">
                     <button class="mdi mdi-chat-alert-outline bg-transparent bd-none mgr-3 pd" @onclick="ShowMessaging"
@@ -145,7 +145,7 @@
 
             @if (closeStartNewMessaging && showMessaging)
             {
-                <div class="hf bg-black-02"
+                <div class="hf bg-black-02 mgb-5"
                      style="position: absolute; bottom: 0; left: 0; right: 0; z-index: 16;">
                     <div class="hx-5 bg-card"
                          style="position: absolute; bottom: 0; left: 0; right: 0; border-top-right-radius: 1rem; border-top-left-radius: 1rem;">
@@ -160,7 +160,7 @@
                                    class="wx-1 pd-2 fsz-12 bg-gray bd-none corner-2">
                         </div>
 
-                        <div class="hf scroll-y" style="border-top-left-radius: 2rem; border-bottom-left-radius: 1rem; border-top-right-radius: 1rem;">
+                        <div class="hf scroll-y pdt-2" style="border-top-left-radius: 2rem; border-bottom-left-radius: 1rem; border-top-right-radius: 1rem;">
                             <StartNewMessage />
                         </div>
                     </div>
@@ -170,7 +170,7 @@
 
             @if (closeStartNewMessaging && showGroupMessaging)
             {
-                <div class="hf bg-black-02"
+                <div class="hf bg-black-02 mgb-5"
                      style="position: absolute; bottom: 0; left: 0; right: 0; z-index: 16;">
                     <div class="hx-5 bg-card"
                          style="position: absolute; bottom: 0; left: 0; right: 0; border-top-right-radius: 1rem; border-top-left-radius: 1rem;">
@@ -179,10 +179,8 @@
                             <div class="flex flex-center">
                                 <i class="mdi mdi-chevron-left cl-primary text-right fsz-20 round pd-2"
                                    @onclick="CloseStartNewMessaging"></i>
-                                <h2 class="fsz-13 cl-primary fw-bold">123 Contacts</h2>
+                                <h2 class="fsz-13 cl-primary fw-bold">Create Group</h2>
                             </div>
-                            <input type="text" placeholder="search contact"
-                                   class="wx-1 pd-2 fsz-12 bg-gray bd-none corner-2">
                         </div>
 
                         <div class="hf scroll-y" style="border-top-left-radius: 2rem; border-bottom-left-radius: 1rem; border-top-right-radius: 1rem;">

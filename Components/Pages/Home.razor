@@ -1,20 +1,15 @@
 ﻿@page "/"
-@rendermode InteractiveServer
 @using Kopa.Components.HomeComponents
 
 <PageTitle>Home</PageTitle>
 
-<div class="pos-rel">
+<div class="pos-rel wvg-5">
     @* <div class="mgb-1 shadow border-5 pos-fix t-0 l-0 r-0 z-10">
         <HomeTopBar OnOpenNotifications="OpenNotifications" OnOpenMessaging="OpenMessaging" />
     </div> *@
 
-    <div class="hf pdb-27">
-        <div class="mgb-2 pdt-5 wvg-5">
-            <KopaHomePeople />
-        </div>
-
-        <div class="mgb-2 wvl-5" style="padding-top: 6.5rem;">
+    <div class="hf">
+        <div class="mgb-2 pdt-5">
             <KopaHomePeople />
         </div>
 
@@ -81,52 +76,130 @@
             </div>
         }
     </div>
+</div>
 
-    @if (createPostTab)
-    {
-        <div class="pos-fix t-0 l-0 r-0 z-15">
-            <CreatePostContent OnClose="CloseCreatePost" />
+
+
+<div class="pos-rel wvl-5">
+    @* <div class="mgb-1 shadow border-5 pos-fix t-0 l-0 r-0 z-10">
+        <HomeTopBar OnOpenNotifications="OpenNotifications" OnOpenMessaging="OpenMessaging" />
+    </div> *@
+
+    <div class="hf pdb-22">
+        <div class="mgb-1 wvl-5" style="padding-top: 6.5rem;">
+            <KopaHomePeople />
         </div>
-    }
 
-    @if (notificationTab)
-    {
-        <div class="pos-fix t-0 l-0 r-0 z-15">
-            <Notifications OnClose="CloseNotifications" OnOpenNotificationPost="OpenOpenNotificationTab" />
+        <div class="mgb-1">
+            <CreatePost OnOpenCreatePost="OpenCreatePost" />
         </div>
-    }
 
-    @if (openNotificationTab)
-    {
-        <div class="pos-fix t-0 l-0 r-0 z-15">
-            <OpenNotification OnCancelOpenNotificationTab="CancelOpenNotificationTab" />
+        @for (int i = 1; i <= 3; i++)
+        {
+            <div class="mgb-1">
+                <PostType1 OnOpenCommentTab="OpenCommentTab" />
+            </div>
+        }
+
+        <div class="mgb-1">
+            <HomeGroupReel />
         </div>
-    }
 
-    @if (messagingTab)
-    {
-        <div class="pos-fix t-0 l-0 r-0 z-15">
-            <Messaging OnClose="CloseMessaging" OnOpenMessageInbox="OpenMessageInbox" />
+        <div class="mgb-1">
+            <ConnectWithPeopleReel />
         </div>
-    }
 
-    @if (messageInbox)
-    {
-        <div class="pos-fix t-0 l-0 r-0 z-15">
-            <MessageInbox OnCancelMessageTab="CloseMessageInbox" />
+        @for (int i = 1; i <= 3; i++)
+        {
+            <div class="mgb-1">
+                <PostType2 OnOpenCommentTab="OpenCommentTab" />
+            </div>
+        }
+
+        <div class="mgb-1">
+            <HomeReel />
         </div>
-    }
 
-    @if (commentTab)
-    {
-        <div class="pos-fix t-0 l-0 r-0 z-15">
-            @* <PostsComment OnCancelCommentTab="CancelCommentTab" OnCommentReply="CommentReply"
+        @for (int i = 1; i <= 3; i++)
+        {
+            <div class="mgb-1">
+                <PostType OnOpenCommentTab="OpenCommentTab" />
+            </div>
+        }
+
+        <div class="mgb-1">
+            <HomeGroupReel />
+        </div>
+
+        <div class="mgb-1">
+            <ConnectWithPeopleReel />
+        </div>
+
+        @for (int i = 1; i <= 3; i++)
+        {
+            <div class="mgb-1">
+                <PostType2 OnOpenCommentTab="OpenCommentTab" />
+            </div>
+        }
+
+        <div class="mgb-1">
+            <HomeReel />
+        </div>
+
+        @for (int i = 1; i <= 3; i++)
+        {
+            <div class="mgb-1">
+                <PostType1 OnOpenCommentTab="OpenCommentTab" />
+            </div>
+        }
+    </div>
+</div>
+    
+
+@if (createPostTab)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <CreatePostContent OnClose="CloseCreatePost" />
+    </div>
+}
+
+@if (notificationTab)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <Notifications OnClose="CloseNotifications" OnOpenNotificationPost="OpenOpenNotificationTab" />
+    </div>
+}
+
+@if (openNotificationTab)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <OpenNotification OnCancelOpenNotificationTab="CancelOpenNotificationTab" />
+    </div>
+}
+
+@if (messagingTab)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <Messaging OnClose="CloseMessaging" OnOpenMessageInbox="OpenMessageInbox" />
+    </div>
+}
+
+@if (messageInbox)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        <MessageInbox OnCancelMessageTab="CloseMessageInbox" />
+    </div>
+}
+
+@if (commentTab)
+{
+    <div class="pos-fix t-0 l-0 r-0 z-15">
+        @* <PostsComment OnCancelCommentTab="CancelCommentTab" OnCommentReply="CommentReply"
                           CommentReply="@commentReply" /> *@
 
-            <PostsComment OnCancelCommentTab="CancelCommentTab" />
-        </div>
-    }
-</div>
+        <PostsComment OnCancelCommentTab="CancelCommentTab" />
+    </div>
+}
 
 @code {
     private bool commentTab = false;

@@ -1,14 +1,10 @@
 @page "/CommunityGroup"
-@rendermode InteractiveServer
+@using Kopa.Components.HomeComponents
 
-<PageTitle>CommunityGroup</PageTitle>
+<PageTitle>Profile</PageTitle>
 
-<div class="pdt-5 pdb-26">
-    <div class="mgb-2 wvg-5">
-        <GroupProfileDetails />
-    </div>
-
-    <div class="mgb-2 wvl-5" style="padding-top: 4rem;">
+<div class="pdt-5 pdb-26 wvg-5">
+    <div class="mgb-2">
         <GroupProfileDetails />
     </div>
 
@@ -16,33 +12,20 @@
         <GroupProfileInfo />
     </div>
 
-    <div class="corner-2 bg-card scroll-x pd mgb-2 wvg-5">
-        <button class="bg-primary-01 cl-primary fsz-14 bg-transparent bd-none pd mgr-2"
+    <div class="corner-2 bg-card scroll-x pd mgb-2">
+        <button class=cl-primary fsz-14 bg-transparent bd-none mgr-2"
                 @onclick="ShowProfilePosts">Posts</button>
-        <button class="bg-primary-01 cl-primary fsz-14 bg-transparent bd-none pd mgr-2"
+        <button class="cl-primary fsz-14 bg-transparent bd-none mgr-2"
                 @onclick="ShowProfilePhotos">Photos</button>
-        <button class="bg-primary-01 cl-primary fsz-14 bg-transparent bd-none pd mgr-2"
+        <button class="cl-primary fsz-14 bg-transparent bd-none mgr-2"
                 @onclick="ShowProfileClips">Clips</button>
-        <button class="bg-primary-01 cl-primary fsz-14 bg-transparent bd-none pd mgr-2"
+        <button class="cl-primary fsz-14 bg-transparent bd-none mgr-2"
                 @onclick="ShowProfilePinned">Pinned</button>
-        <button class="bg-primary-01 cl-primary fsz-14 bg-transparent bd-none pd mgr-2"
+        <button class="cl-primary fsz-14 bg-transparent bd-none mgr-2"
                 @onclick="ShowProfileBookmarked">Bookmarked</button>
     </div>
 
-    <div class="corner-2 bg-card scroll-x pd mgb-2 wvl-5">
-        <button class="bg-primary-01 cl-primary fsz-12 bg-transparent bd-none pd mgr-1"
-                @onclick="ShowProfilePosts">Posts</button>
-        <button class="bg-primary-01 cl-primary fsz-12 bg-transparent bd-none pd mgr-1"
-                @onclick="ShowProfilePhotos">Photos</button>
-        <button class="bg-primary-01 cl-primary fsz-12 bg-transparent bd-none pd mgr-1"
-                @onclick="ShowProfileClips">Clips</button>
-        <button class="bg-primary-01 cl-primary fsz-12 bg-transparent bd-none pd mgr-1"
-                @onclick="ShowProfilePinned">Pinned</button>
-        <button class="bg-primary-01 cl-primary fsz-12 bg-transparent bd-none pd mgr-2"
-                @onclick="ShowProfileBookmarked">Bookmarked</button>
-    </div>
-
-    @if (showProfilePosts)
+        @if (showProfilePosts)
     {
         <div class="mgb-2">
             <CreatePost />
@@ -76,10 +59,74 @@
     @if (showProfileBookmarked)
     {
         <div class="mgb-2">
+            <GroupMembersPost/>
+        </div>
+    }
+</div>
+
+
+
+<div class="pdb-22 wvl-5">
+    <div class="mgb-1" style="padding-top: 6.6rem;">
+        <GroupProfileDetails />
+    </div>
+
+    <div class="mgb-1">
+        <GroupProfileInfo />
+    </div>
+
+    <div class="bg-card scroll-x pd mgb-1">
+        <button class="cl-primary fsz-12 bg-transparent bd-none mgr-1"
+                @onclick="ShowProfilePosts">Posts</button>
+        <button class="cl-primary fsz-12 bg-transparent bd-none mgr-1"
+                @onclick="ShowProfilePhotos">Photos</button>
+        <button class="cl-primary fsz-12 bg-transparent bd-none mgr-1"
+                @onclick="ShowProfileClips">Clips</button>
+        <button class="cl-primary fsz-12 bg-transparent bd-none mgr-1"
+                @onclick="ShowProfilePinned">Pinned</button>
+        <button class="cl-primary fsz-12 bg-transparent bd-none mgr-2"
+                @onclick="ShowProfileBookmarked">Bookmarked</button>
+    </div>
+
+        @if (showProfilePosts)
+    {
+        <div class="mgb-1">
+            <CreatePost />
+        </div>
+
+        <div class="mgb-1">
+            <PostType />
+        </div>
+    }
+
+    @if (showProfilePhotos)
+    {
+        <div class="mgb-1">
+            <GroupProfilePhotos />
+        </div>
+    }
+
+    @if (showProfileClips)
+    {
+        <div class="mgb-1">
+            <GroupProfileClips />
+        </div>
+    }
+
+    @if (showProfilePinned)
+    {
+        <div class="mgb-1">
+            <GroupMembersPost />
+        </div>
+    }
+    @if (showProfileBookmarked)
+    {
+        <div class="mgb-1">
             <GroupMembersPost />
         </div>
     }
 </div>
+
 
 
 @code {
