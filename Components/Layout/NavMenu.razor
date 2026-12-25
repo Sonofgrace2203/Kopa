@@ -153,7 +153,7 @@
                 </div> *@
 
                 <div class="mgb-2 flex flex-start pd-2" style="cursor: pointer;" @onclick="OpenMoreMenu">
-                    <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;" href=""
+                    <NavLink class="nav-link cl-black flex flex-center stack" style="text-decoration: none;"
                              Match="NavLinkMatch.All">
                         @* <img src="icons/NavMenuIcons/Setting.png" alt="" class="wx-04 hx-04 mgr-3 mgb-2 pdt-2"> *@
                         <i class="mdi mdi-menu fsz-35 pdt-2"></i>
@@ -172,7 +172,7 @@
 
         @if (showMoreMenu)
         {
-            <div class="bg-card"
+            <div class="bg-card slide-in-bottom"
                  style="position: fixed; top: 0; bottom: 0; left: 0; right: 0; z-index: 30px; height: 100vh;">
                 <div class="pd-2 bg-card pos-rel">
                     <div class="flex flex-spacebetween flex-center pd shadow-border-5 bg-card pos-abs t-0 l-0 r-0">
@@ -283,7 +283,7 @@
                             </div>
 
                             <div class="bg-gray text-center pd mgb-2 corner-2">
-                                <NavLink class="nav-link cl-black fw-bold" style="text-decoration: none;" href="weather">
+                                <NavLink class="nav-link cl-black fw-bold" style="text-decoration: none;" href="">
                                     <i class="mdi mdi-logout fsz-13"></i>
                                     <span class="fsz-12" aria-hidden="true">Logout</span>
                                 </NavLink> 

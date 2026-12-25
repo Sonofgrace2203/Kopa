@@ -1,10 +1,13 @@
+@using Kopa.Components.Pages
 @inject NavigationManager Nav
+
+@rendermode InteractiveServer
 
 <div class="" style="position: relative;">
     <div class="bg-card corner-2 shadow-border-1 wvg-5" style="position: relative;">
         <div class="pd-2">
             <div class="flex flex-spacebetween flex-center pdb-3">
-                <div class="flex pd-2 flex-center" @onclick="OpenPostProfileCard" style="cursor: pointer;">
+                <div class="flex pd-2 flex-center wf" @onclick="OpenPostProfileCard" style="cursor: pointer;">
                     <img src="icons/dodorice.jpeg" alt="" class="round hx-03 wx-03 mgr-3">
 
                     <div class="">
@@ -18,27 +21,34 @@
                         </div>
                     </div>
                 </div>
-                <i class="mdi mdi-dots-vertical"
-                   style="display: @(openPostMenuCard ? "none" : "block"); cursor: pointer;"
-                   @onclick="OpenPostMenuCard"></i>
 
-                @if (openPostMenuCard)
-                {
-                    <div class style="position: relative;">
-                        <i class="mdi mdi-close mgb-3 style=" position: absolute; top: 40px; right: 10px;"
-                           style="cursor: pointer;" @onclick="ClosePostMenuCard"></i>
+                <div class="pd wf" @onclick='() => Nav.NavigateTo("PostContent")'>
+                    
+                </div>
+
+                <div>
+                    <i class="mdi mdi-dots-vertical"
+                       style="display: @(openPostMenuCard ? "none" : "block"); cursor: pointer;"
+                       @onclick="OpenPostMenuCard"></i>
+
+                    @if (openPostMenuCard)
+                    {
+                        <div class style="position: relative;">
+                            <i class="mdi mdi-close mgb-3 style=" position: absolute; top: 40px; right: 10px;"
+                               style="cursor: pointer;" @onclick="ClosePostMenuCard"></i>
                         
-                        <div style="position: relative;">
-                            <div class="shadow-border-2" style="position: absolute; top: 2px; right: 5px;">
-                                <PostMenuCard />
+                            <div style="position: relative;">
+                                <div class="shadow-border-2" style="position: absolute; top: 2px; right: 5px;">
+                                    <PostMenuCard />
+                                </div>
                             </div>
                         </div>
-                    </div>
-                }
+                    }
+                </div>
             </div>
         </div>
 
-        <div class="mgb-2 hx-5" @onclick='() => Nav.NavigateTo("PostContent")'>
+        <div class="mgb-2 hx-5" @onclick="OpenPostFileView">
             <img src="icons/dodorice.jpeg" alt="" class="wp-100 hf">
         </div>
 
@@ -73,7 +83,8 @@
     <div class="bg-card shadow-border-1 mgb-1 wvl-5">
         <div class="pd-2">
             <div class="flex flex-spacebetween flex-center pdb-3">
-                <div class="flex flex-center pd-2" style="cursor: pointer;" @onclick='() => Nav.NavigateTo("Profile")'>
+                <div class="flex flex-center pd-2 pdr-0 wf" style="cursor: pointer;"
+                     @onclick='() => Nav.NavigateTo("Profile")'>
                     <img src="icons/dodorice.jpeg" alt="" class="round hx-03 wx-03 mgr-3">
 
                     <div>
@@ -88,27 +99,33 @@
                     </div>
                 </div>
 
-                <i class="mdi mdi-dots-vertical"
-                   style="display: @(openPostMenuCard ? "none" : "block"); cursor: pointer;"
-                   @onclick="OpenPostMenuCard"></i>
+                <div class="pd wf" @onclick='() => Nav.NavigateTo("PostContent")'>
+                    
+                </div>
 
-                @if (openPostMenuCard)
-                {
-                    <div class style="position: relative;">
-                        <i class="mdi mdi-close mgb-3 style=" position: absolute; top: 40px; right: 10px;"
-                           style="cursor: pointer;" @onclick="ClosePostMenuCard"></i>
+                <div>
+                    <i class="mdi mdi-dots-vertical"
+                       style="display: @(openPostMenuCard ? "none" : "block"); cursor: pointer;"
+                       @onclick="OpenPostMenuCard"></i>
+
+                    @if (openPostMenuCard)
+                    {
+                        <div class style="position: relative;">
+                            <i class="mdi mdi-close mgb-3 style=" position: absolute; top: 40px; right: 10px;"
+                               style="cursor: pointer;" @onclick="ClosePostMenuCard"></i>
                         
-                        <div style="position: relative;">
-                            <div class="shadow-border-2" style="position: absolute; top: 2px; right: 5px;">
-                                <PostMenuCard />
+                            <div style="position: relative;">
+                                <div class="shadow-border-2" style="position: absolute; top: 2px; right: 5px;">
+                                    <PostMenuCard />
+                                </div>
                             </div>
                         </div>
-                    </div>
-                }
+                    }
+                </div>
             </div>
         </div>
 
-        <div class="mgb-2 hx-4" @onclick='() => Nav.NavigateTo("PostContent")'>
+        <div class="mgb-2 hx-4" @onclick="OpenPostFileView">
             <img src="icons/dodorice.jpeg" alt="" class="wf hf">
         </div>
 
@@ -131,11 +148,17 @@
     </div>
 </div>
 
+@if (postFileView)
+{
+    <PostFileView OnClosePostFileView="ClosePostFileView" />
+}
+
 
 @code {
     private bool openPostMenuCard = false;
     private bool openPostProfileCard = false;
     private bool closePostProfileCard = false;
+    private bool postFileView = false;
     [Parameter] public EventCallback OnOpenCommentTab { get; set; }
 
     public async Task OpenCommentTab()
@@ -163,5 +186,14 @@
     {
         closePostProfileCard = true;
         openPostProfileCard = false;
+    }
+
+    private void OpenPostFileView()
+    {
+        postFileView = true;
+    }
+    private void ClosePostFileView()
+    {
+        postFileView = false;
     }
 }

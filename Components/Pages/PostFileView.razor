@@ -1,0 +1,77 @@
+<div class="wvg-5">
+    <div class="pos-fix t-0 b-0 l-0 r-0 bg-black wf z-10" style="height: 100vh;">
+        <div class="hf wf stack" style="position: relative;">
+            <div class="flex mg-a wx-5 hf">
+                <div>
+
+                </div>
+
+                <div class="hf wf pdt-10 pdb-10">
+                    <img src="icons/dodorice.jpeg" alt="" class="hx-5 wf">
+                </div>
+
+                <div>
+                    <div class="pos-rel hf">
+                        <div class="pos-abs t-0">
+                            <button class="mdi mdi-close fsz-25 bg-transparent bd-none pd"
+                                    @onclick="ClosePostFileView"></button>
+                        </div>
+                        <div class="stack pd pos-abs b-0">
+                            <button class="mdi mdi-thumb-up-outline fsz-25 bg-transparent bd-none pd"></button>
+                            <button class="mdi mdi-comment-outline fsz-25 bg-transparent bd-none pd"></button>
+                            <button class="mdi mdi-share-outline fsz-25 bg-transparent bd-none pd"></button>
+                            <button class="mdi mdi-dots-horizontal fsz-25 bg-transparent bd-none pd"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            @* <div style="position: absolute; bottom: 0; left: 0; z-index: 30px;">
+            <ReplyInput />
+        </div> *@
+        </div>
+    </div>
+
+</div>
+
+<div class="wvl-5">
+    <div class="pos-fix t-0 b-0 l-0 r-0 bg-black wf z-20" style="height: 100vh;">
+        <div class="hf wf stack">
+            <div class="wf hf">
+
+                <div class="hf wf pos-rel">
+                    <div class="pos-abs t-0 r-0 mgt-10">
+                        <button class="mdi mdi-close fsz-25 bg-transparent bd-none pd"
+                                @onclick="ClosePostFileView"></button>
+                    </div>
+                                        
+                    <div class="flex flex-center align-center hf">
+                        <img src="icons/dodorice.jpeg" alt="" class="wf">
+                    </div>
+
+
+                    <div class="stack pd mgb-10 pos-abs b-0 r-0">
+                        <button class="mdi mdi-thumb-up-outline fsz-25 bg-transparent bd-none pd"></button>
+                        <button class="mdi mdi-comment-outline fsz-25 bg-transparent bd-none pd"></button>
+                        <button class="mdi mdi-share-outline fsz-25 bg-transparent bd-none pd"></button>
+                        <button class="mdi mdi-dots-horizontal fsz-25 bg-transparent bd-none pd"></button>
+                    </div>
+                </div>
+
+               
+            </div>
+            @* <div style="position: absolute; bottom: 0; left: 0; z-index: 30px;">
+            <ReplyInput />
+        </div> *@
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public EventCallback OnClosePostFileView { get; set; }
+
+    public async Task ClosePostFileView()
+    {
+        await OnClosePostFileView.InvokeAsync();
+    }
+}
+
